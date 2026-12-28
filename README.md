@@ -1,5 +1,7 @@
 # TerraScope
 
+**[Live Demo](https://terrascope-flax.vercel.app/)** · [Blind Discovery](https://terrascope-flax.vercel.app/?mode=blind&region=tethyan_belt&model=xgb_pu_unweighted) · [Andes AI Analysis](https://terrascope-flax.vercel.app/?mode=ai&h3=84b22e5ffffffff) · [Escondida Geology Search](https://terrascope-flax.vercel.app/?mode=similar&deposit=usgs-copper-6fe57a263c576b3f&min_distance_km=1500&only_unexplored=true)
+
 **How much land would you have to search to rediscover a known copper district?** TerraScope ranks prospective ground on a 3D globe, hides discoveries for blind regional tests, and retrieves distant geological analogs. Every score, explanation and comparison resolves to a real H3 cell and a versioned data snapshot.
 
 [Quickstart](#quickstart) · [Guided demo](#guided-demo) · [Results](#what-the-models-recovered) · [Architecture](ARCHITECTURE.md) · [Release evidence](PROGRESS.md#phase-7--complete) · [Hosting](#hosting)
@@ -10,7 +12,7 @@
 
 ## Guided demo
 
-Start the app, then choose **? → Guided Exploration Scenarios**. Each link below opens the local app. **Copy link** shares the current origin and selection. A localhost link works on a machine running TerraScope.
+Use the live links above or choose **? → Guided Exploration Scenarios** in the app. The links below open a local instance after [quickstart](#quickstart). **Copy link** shares the current origin and selection.
 
 1. [Blind Discovery · Tethyan Belt](http://localhost:3000/?mode=blind&region=tethyan_belt&model=xgb_pu_unweighted) — Inspect the ranked hexagons, set a search budget, then reveal actual discoveries. Toggle **Confirmed Deposits** to reproduce the example above. Shared challenges start hidden.
 2. [Predict Anywhere · High-Potential Andes](http://localhost:3000/?mode=ai&h3=84b22e5ffffffff) — Inspect a Chilean cell in the 98.68th percentile with no USGS records. Check the signed TreeSHAP drivers and missing-data indicators before interpreting the score.
@@ -121,6 +123,30 @@ DATA_STORE_BACKEND=postgis docker compose up --build -d --wait
 ## Hosting
 
 Before sharing a public link, review data redistribution and deployment permissions, particularly the WGM2012 notice below. The API has no built-in user authentication. Put an access-controlled HTTPS gateway in front of private deployments. CORS only determines which browser origins can read cross-origin responses.
+
+### Live demo on Vercel Hobby
+
+The personal demo runs at $0/month within [Hobby limits](https://vercel.com/docs/plans/hobby). Two projects serve the [FastAPI backend](https://terrascope-api-iota.vercel.app/api/health) and the [Next.js frontend](https://terrascope-flax.vercel.app/). The first API request after inactivity can take several seconds while DuckDB and FAISS load.
+
+1. Create a FastAPI project and a Next.js project. Use `frontend` as the Next.js root and Node 24. Set the API project's production variables to `DATA_STORE_BACKEND=duckdb` and `CORS_ORIGINS` equal to the frontend HTTPS origin. Set the frontend's server-side `API_ORIGIN` to the API HTTPS origin. Omit trailing slashes and leave `NEXT_STANDALONE` unset.
+2. From the repository root, stage the committed snapshot and deploy both projects. Replace the project names if deploying a fork. The API staging script preserves the snapshot paths and excludes raw downloads.
+
+   ```sh
+   work=$(mktemp -d)
+   python3 scripts/stage_vercel_api.py "$work/api"
+   mkdir "$work/web"
+   git archive HEAD frontend | tar -xf - -C "$work/web"
+   (cd "$work/api" && npx vercel deploy --project terrascope-api --prod --archive=tgz)
+   (cd "$work/web" && npx vercel deploy --project terrascope --prod)
+   ```
+
+3. Check `/api/health` on both hosts for HTTP 200 and `ready: true`. The API logs peak process RSS in KiB on each health check.
+
+### Hugging Face Docker Spaces
+
+[CPU Basic](https://huggingface.co/docs/hub/spaces-overview) includes 16 GB RAM and 2 vCPUs at no hourly charge. Creating a Docker Space requires a paid plan, so this path only works with an eligible account. After signing in with write access, run `uv run scripts/deploy_hf_space.py --origin https://<frontend-host>` with the actual frontend origin. The helper publishes the API stage on port 7860. Verify readiness before switching Vercel's `API_ORIGIN` and redeploying the frontend.
+
+### Render and Vercel
 
 1. Make the full snapshot available with its manifests in an authorized Git repository. The [Render Blueprint](render.yaml) builds from the repository root with [backend/Dockerfile](backend/Dockerfile), serves DuckDB and uses `/api/health`. It selects the Standard plan, which can incur charges.
 2. In Render, choose **New → Blueprint**, connect the repository and select the release branch. Set `CORS_ORIGINS` to your exact intended frontend HTTPS origin, or the comma-separated set of trusted origins. Verify `https://<api-host>/api/health` reports `ready: true`. [Render Blueprints](https://render.com/docs/infrastructure-as-code) · [Docker on Render](https://render.com/docs/docker)
