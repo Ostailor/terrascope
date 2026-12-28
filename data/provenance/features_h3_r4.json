@@ -1,0 +1,3066 @@
+{
+  "version": 1,
+  "built_at": "2026-12-27T21:19:11+00:00",
+  "h3_resolution": 4,
+  "grid_sha256": "899e930080d45d7b01b3e8b64dfc26f1ce32776a74b85ea67046cdc133ba05bd",
+  "land_area_km2": 134477405.68591723,
+  "spatial_block_count": 481,
+  "cell_count": 82850,
+  "whole_cell_area_km2": 148434892.93173808,
+  "clipped_land_area_km2": 134477405.68591675,
+  "usgs_site_count": 2393,
+  "usgs_cell_count": 1415,
+  "status_counts": {
+    "prospect": 1510,
+    "deposit": 853,
+    "unclassified": 30
+  },
+  "holdout_regions": {
+    "chile": {
+      "cell_count": 597,
+      "whole_cell_area_km2": 979919.7733655414,
+      "clipped_land_area_km2": 719896.9559126401,
+      "usgs_site_count": 80,
+      "usgs_cell_count": 45,
+      "status_counts": {
+        "deposit": 65,
+        "prospect": 15
+      }
+    },
+    "peru": {
+      "cell_count": 668,
+      "whole_cell_area_km2": 1354816.645982277,
+      "clipped_land_area_km2": 1287184.1431223864,
+      "usgs_site_count": 60,
+      "usgs_cell_count": 41,
+      "status_counts": {
+        "deposit": 45,
+        "prospect": 15
+      }
+    },
+    "indonesia_sw_pacific": {
+      "cell_count": 2559,
+      "whole_cell_area_km2": 4782890.076157099,
+      "clipped_land_area_km2": 2727130.9186366745,
+      "usgs_site_count": 274,
+      "usgs_cell_count": 153,
+      "status_counts": {
+        "prospect": 191,
+        "deposit": 81,
+        "unclassified": 2
+      }
+    },
+    "sw_usa": {
+      "cell_count": 949,
+      "whole_cell_area_km2": 1843569.3988410993,
+      "clipped_land_area_km2": 1794231.9953910217,
+      "usgs_site_count": 116,
+      "usgs_cell_count": 66,
+      "status_counts": {
+        "deposit": 78,
+        "prospect": 38
+      }
+    },
+    "tethyan_belt": {
+      "cell_count": 2751,
+      "whole_cell_area_km2": 5133097.721016076,
+      "clipped_land_area_km2": 4740363.848809589,
+      "usgs_site_count": 471,
+      "usgs_cell_count": 214,
+      "status_counts": {
+        "prospect": 361,
+        "deposit": 102,
+        "unclassified": 8
+      }
+    }
+  },
+  "observations": {
+    "mineral_id": "copper",
+    "filename": "deposits_copper.parquet",
+    "sha256": "4fc71af529c20af9bbaa9dce16731d391d3ded299fd364941249e6984cac52b1",
+    "sources": [
+      {
+        "filename": "Porphyry_datasheet.csv",
+        "url": "https://www.sciencebase.gov/catalog/file/get/67210ae5d34ed0f827eaa791?f=__disk__ba%2F0d%2Ff6%2Fba0df6a55b5f10d82c6df6de07dba4f15afa4835",
+        "citation": "https://doi.org/10.5066/P14CCESQ",
+        "downloaded_at": "2026-12-27T20:15:24+00:00",
+        "sha256": "eedf7eb3f23fb29db617b4af97482df0574c0adfc5160276dae57aae76aaa550"
+      },
+      {
+        "filename": "PorCuTX2008.txt",
+        "url": "https://pubs.usgs.gov/of/2008/1155/data/PorCuTX2008.txt",
+        "citation": "https://doi.org/10.3133/ofr20081155",
+        "downloaded_at": "2026-12-27T20:15:25+00:00",
+        "sha256": "4c3b05ed53da331dd8ee52b3584cc25d43d674a37c9077bb2197e89a3c957a1c"
+      }
+    ],
+    "role": "Post-build diagnostic reference only",
+    "total": 2393,
+    "joined": 2393,
+    "join_pct": 100.0,
+    "misses": []
+  },
+  "sources": {
+    "grid": [
+      {
+        "filename": "natural_earth/ne_10m_admin_0_countries.zip",
+        "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_countries.zip",
+        "citation": "Natural Earth, 1:10 million admin 0 countries (public domain).",
+        "downloaded_at": "2026-12-27T20:22:37+00:00",
+        "bytes": 4930492,
+        "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+      },
+      {
+        "filename": "natural_earth/ne_10m_admin_1_states_provinces.zip",
+        "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_1_states_provinces.zip",
+        "citation": "Natural Earth, 1:10 million admin 1 states provinces (public domain).",
+        "downloaded_at": "2026-12-27T20:22:39+00:00",
+        "bytes": 14909524,
+        "sha256": "efc59726337323058f9446210adc96673179cd344e053666ee3d28cb58ba2b05"
+      },
+      {
+        "filename": "natural_earth/ne_10m_land.zip",
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+        "citation": "Natural Earth, 1:10 million land (public domain).",
+        "downloaded_at": "2026-12-27T20:22:33+00:00",
+        "bytes": 3269070,
+        "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc"
+      },
+      {
+        "filename": "natural_earth/ne_10m_minor_islands.zip",
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_minor_islands.zip",
+        "citation": "Natural Earth, 1:10 million minor islands (public domain).",
+        "downloaded_at": "2026-12-27T20:22:36+00:00",
+        "bytes": 314932,
+        "sha256": "47c0b3ce26df7b4dbabdbb251023918cb2f5c83462a426288f1f253da7284db2"
+      }
+    ],
+    "tectonics": [
+      {
+        "filename": "tectonics/GVP_Holocene.geojson",
+        "url": "https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GVP-VOTW:Smithsonian_VOTW_Holocene_Volcanoes&outputFormat=application/json&propertyName=Volcano_Number,GeoLocation",
+        "citation": "Smithsonian Global Volcanism Program, Volcanoes of the World, Holocene WFS https://volcano.si.edu/database/webservices.cfm",
+        "downloaded_at": "2026-12-27T20:23:44+00:00",
+        "bytes": 305156,
+        "sha256": "05de0aa07eadab1d2dbdab7132217d9f38702b07b721d8052a27005d6886db57"
+      },
+      {
+        "filename": "tectonics/GVP_Pleistocene.geojson",
+        "url": "https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GVP-VOTW:Smithsonian_VOTW_Pleistocene_Volcanoes&outputFormat=application/json&propertyName=Volcano_Number,GeoLocation",
+        "citation": "Smithsonian Global Volcanism Program, Volcanoes of the World, Pleistocene WFS https://volcano.si.edu/database/webservices.cfm",
+        "downloaded_at": "2026-12-27T20:23:45+00:00",
+        "bytes": 371179,
+        "sha256": "41c25a00c304e895ad62d51e6ba0ecfdd450ddc5d87291aeb6d2111904485d4c"
+      },
+      {
+        "filename": "tectonics/PB2002_orogens.json",
+        "url": "https://raw.githubusercontent.com/fraxen/tectonicplates/339b0c56563c118307b1f4542703047f5f698fae/GeoJSON/PB2002_orogens.json",
+        "citation": "Bird (2003), PB2002, https://doi.org/10.1029/2001GC000252. Hugo Ahlenius / Nordpil, https://github.com/fraxen/tectonicplates. ODC-By 1.0 https://opendatacommons.org/licenses/by/1-0/",
+        "downloaded_at": "2026-12-27T20:23:45+00:00",
+        "bytes": 33209,
+        "sha256": "d808c74e3f9f22aae37b8670d05e03990d94aa8a06c82485069d3d3a56767c3a"
+      },
+      {
+        "filename": "tectonics/PB2002_plates.json",
+        "url": "https://raw.githubusercontent.com/fraxen/tectonicplates/339b0c56563c118307b1f4542703047f5f698fae/GeoJSON/PB2002_plates.json",
+        "citation": "Bird (2003), PB2002, https://doi.org/10.1029/2001GC000252. Hugo Ahlenius / Nordpil, https://github.com/fraxen/tectonicplates. ODC-By 1.0 https://opendatacommons.org/licenses/by/1-0/",
+        "downloaded_at": "2026-12-27T20:23:45+00:00",
+        "bytes": 327718,
+        "sha256": "922918f970baf7e645821a4a728b945dbb5eeac1337d71d087fba021bcc79e21"
+      },
+      {
+        "filename": "tectonics/PB2002_steps.json",
+        "url": "https://raw.githubusercontent.com/fraxen/tectonicplates/339b0c56563c118307b1f4542703047f5f698fae/GeoJSON/PB2002_steps.json",
+        "citation": "Bird (2003), PB2002, https://doi.org/10.1029/2001GC000252. Hugo Ahlenius / Nordpil, https://github.com/fraxen/tectonicplates. ODC-By 1.0 https://opendatacommons.org/licenses/by/1-0/",
+        "downloaded_at": "2026-12-27T20:23:43+00:00",
+        "bytes": 10371475,
+        "sha256": "528fdeb1d57eb3d4c6e730951eabc6fd7da9dbc5fc7038b9f19100c52b986c9a"
+      }
+    ],
+    "accessibility": [
+      {
+        "filename": "natural_earth/ne_10m_coastline.zip",
+        "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_coastline.zip",
+        "citation": "Natural Earth 1:10m coastline. https://www.naturalearthdata.com/",
+        "downloaded_at": "2026-12-27T20:22:54+00:00",
+        "bytes": 3069451,
+        "sha256": "bfa04cdbcbef07ef90dfca1dabb48062eca29900a113df0f389303e255484017"
+      },
+      {
+        "filename": "natural_earth/ne_10m_populated_places.zip",
+        "url": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_populated_places.zip",
+        "citation": "Natural Earth 1:10m populated places. https://www.naturalearthdata.com/",
+        "downloaded_at": "2026-12-27T20:22:55+00:00",
+        "bytes": 2811199,
+        "sha256": "cd149186f03d2603e0410da399b980a4357d0ac32d3a2305a49ed3dffcc41d7b"
+      }
+    ],
+    "topography": [
+      {
+        "filename": "noaa/ETOPO_2022_v1_60s_N90W180_surface.tif",
+        "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif",
+        "citation": "NOAA NCEI (2022), ETOPO 2022 surface 60s, https://doi.org/10.25921/fd45-gt74",
+        "downloaded_at": "2026-12-27T20:24:37+00:00",
+        "bytes": 465969062,
+        "sha256": "9d27d4b8ea8e76977e2988bca667d7c8fa68b927355feffcddd6b4875a7fd08e"
+      }
+    ],
+    "magnetic": [
+      {
+        "filename": "noaa/EMAG2_V3_20170530.zip",
+        "url": "https://www.ngdc.noaa.gov/geomag/data/EMAG2/EMAG2_V3_20170530.zip",
+        "citation": "NOAA NCEI EMAG2v3, 2017-05-30 ASCII source, https://doi.org/10.7289/V5H70CVX",
+        "downloaded_at": "2026-12-27T20:25:54+00:00",
+        "bytes": 1167583749,
+        "sha256": "502958066dec31d1d24b9d1b95d58e5ff630af14b02ba180b0a27321c39208c5"
+      }
+    ],
+    "gravity": [
+      {
+        "filename": "gravity/WGM2012_Bouguer_ponc_2min.grd",
+        "url": "https://api.sedoo.fr/formater-catalogue-prod/data/wget/df2dab2d-a826-4776-b49f-61e8b284c409/WGM2012_Bouguer_ponc_2min.grd",
+        "citation": "Bonvalot, S., Briais, A., Kuhn, M., Peyrefitte, A., Vales, N., Biancale, R., Gabalda, G., Moreaux, G., Reinquin, F. & Sarrailh, M. (2012). Global grids: World Gravity Map (WGM2012). Bureau Gravimétrique International. https://doi.org/10.18168/bgi.23",
+        "downloaded_at": "2026-12-27T20:29:47+00:00",
+        "bytes": 233410500,
+        "sha256": "5d974c014b19584f14f47bc4df1c13bd8ba482da8e819112eff8fd5ce6f9f1c1"
+      },
+      {
+        "filename": "gravity/WGM2012_Freeair_ponc_2min.grd",
+        "url": "https://api.sedoo.fr/formater-catalogue-prod/data/wget/df2dab2d-a826-4776-b49f-61e8b284c409/WGM2012_Freeair_ponc_2min.grd",
+        "citation": "Bonvalot, S., Briais, A., Kuhn, M., Peyrefitte, A., Vales, N., Biancale, R., Gabalda, G., Moreaux, G., Reinquin, F. & Sarrailh, M. (2012). Global grids: World Gravity Map (WGM2012). Bureau Gravimétrique International. https://doi.org/10.18168/bgi.23",
+        "downloaded_at": "2026-12-27T20:29:43+00:00",
+        "bytes": 233410292,
+        "sha256": "7f02400f22acdcc3d4fa477020620969bedbf7f922991a2b6458062a6df1c557"
+      }
+    ],
+    "geology": [
+      {
+        "filename": "macrostrat/carto/4/0/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/0/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:24+00:00",
+        "bytes": 3735,
+        "sha256": "2ac66d7aad3f616d2e001b34831b16831b2de24fde97658c6b172a328c727d40"
+      },
+      {
+        "filename": "macrostrat/carto/4/0/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/0/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:24+00:00",
+        "bytes": 6267,
+        "sha256": "d64ac5de22f2338cffa7809bb4725570062e636bbae86b6146c91a9441dba815"
+      },
+      {
+        "filename": "macrostrat/carto/4/0/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/0/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:24+00:00",
+        "bytes": 1626,
+        "sha256": "895f5538a2272b7ec6296f0d7cc5591b88f833b94c47e9b85135381464b070c5"
+      },
+      {
+        "filename": "macrostrat/carto/4/0/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/0/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:24+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/0/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/0/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:24+00:00",
+        "bytes": 7565,
+        "sha256": "969d93720dca4aa0ffe634f4c1c5e37ed7307a017ac8969909e4de59ea2047a3"
+      },
+      {
+        "filename": "macrostrat/carto/4/0/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/0/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:24+00:00",
+        "bytes": 73845,
+        "sha256": "b98841e0e42d05d9cb2355bcb605886037f7dc07e97e36196527aeb2db882e82"
+      },
+      {
+        "filename": "macrostrat/carto/4/0/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/0/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:24+00:00",
+        "bytes": 142622,
+        "sha256": "a6a6b63b5940e748f8a97c9d2f639023f0974546d8272f39a91aea0b129c2523"
+      },
+      {
+        "filename": "macrostrat/carto/4/0/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/0/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:24+00:00",
+        "bytes": 40415,
+        "sha256": "0f44fedc998e8098ba5b9addaeaf4a553c27c3713e1e0e6492134c3a27259e08"
+      },
+      {
+        "filename": "macrostrat/carto/4/0/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/0/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:24+00:00",
+        "bytes": 1293,
+        "sha256": "feacc3f752916d6c6a31b52577da1ef0f43f9a61535aa59ab133cd89894912e7"
+      },
+      {
+        "filename": "macrostrat/carto/4/0/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/0/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:24+00:00",
+        "bytes": 1779,
+        "sha256": "59c001079b04c923948e33a928bfbe4aecf64a0e20c66b6c90a442f9d3336df2"
+      },
+      {
+        "filename": "macrostrat/carto/4/0/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/0/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:24+00:00",
+        "bytes": 2534,
+        "sha256": "3284a1b53bc4936da3236014e3d11f39ccfdcf6ae0feab079e41c15614be3771"
+      },
+      {
+        "filename": "macrostrat/carto/4/0/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/0/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:24+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/1/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/1/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 4359,
+        "sha256": "840314d6045dac8ecace496add8b6849bf21ccf7f52fa04afc1ff83f9930bcec"
+      },
+      {
+        "filename": "macrostrat/carto/4/1/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/1/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 3800,
+        "sha256": "b06d74150a6e8ed0613b6f295f9c243f825ff978bbca7f213d956686156ecfcd"
+      },
+      {
+        "filename": "macrostrat/carto/4/1/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/1/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/1/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/1/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/1/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/1/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 5500,
+        "sha256": "df054c1bdcd3e16868ad47271ed5812a263cea0765bcfb447bd2d9f4428e978e"
+      },
+      {
+        "filename": "macrostrat/carto/4/1/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/1/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 135785,
+        "sha256": "34c56f8a832cc4d1bc5902eae63be1d7b759312c3d74a842566d730bd21c2de5"
+      },
+      {
+        "filename": "macrostrat/carto/4/1/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/1/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 327711,
+        "sha256": "f4766d716520d0bc0162a3a07a4ba3db9e94102ab91dba6dbe5d8e04db177038"
+      },
+      {
+        "filename": "macrostrat/carto/4/1/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/1/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 28942,
+        "sha256": "6a069df45182fb73ba1e2c5a1eb4891dbe9a9c89606655f4f75cc28905985d9d"
+      },
+      {
+        "filename": "macrostrat/carto/4/1/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/1/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 21429,
+        "sha256": "b4150edf7fd7da49d5b19b91a4ab0838694deb34273264837e5e7cbcdf1e9ba4"
+      },
+      {
+        "filename": "macrostrat/carto/4/1/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/1/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 2723,
+        "sha256": "249727c81f454188dee09e623309c3e5b79d13168b60827ee1f9c725bca5b8ab"
+      },
+      {
+        "filename": "macrostrat/carto/4/1/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/1/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 1992,
+        "sha256": "08690ac4859c7a6b9b24ed6ae64ee3e7fbd024c619b7603b818a30a0ebaf82e4"
+      },
+      {
+        "filename": "macrostrat/carto/4/1/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/1/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/10/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/10/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 3907,
+        "sha256": "4f754e3c43b95e358faa152d482391fc165adc469ee109aabd3bbb6c759331c3"
+      },
+      {
+        "filename": "macrostrat/carto/4/10/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/10/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 34499,
+        "sha256": "f84fc1365ef12712373f32a317a28fff542ea1691e624d7f51c7dfab466c910b"
+      },
+      {
+        "filename": "macrostrat/carto/4/10/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/10/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 1157,
+        "sha256": "29a8c83fca6634bd49ca57835f8b51895e777cf719d9261128f1734181eb46d5"
+      },
+      {
+        "filename": "macrostrat/carto/4/10/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/10/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 1113,
+        "sha256": "66444e7ffeba935241dc69d12a0cc70ddcf0e18e513b8cf59385c07052b9727a"
+      },
+      {
+        "filename": "macrostrat/carto/4/10/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/10/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 30934,
+        "sha256": "50ce2486ed072c3fd08f7806af63af3ac60ad88c79764e4e7f48076c2beaf18a"
+      },
+      {
+        "filename": "macrostrat/carto/4/10/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/10/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 78229,
+        "sha256": "04986fae10457a15798abb2d9cb4c637dd9aec8bde7127ee25260dae2f12ced4"
+      },
+      {
+        "filename": "macrostrat/carto/4/10/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/10/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 120736,
+        "sha256": "5a5c4e63e54c56b25b0170b607695490b1b198fe389628b1036e51805a7e809a"
+      },
+      {
+        "filename": "macrostrat/carto/4/10/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/10/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 244745,
+        "sha256": "c19fc677fb7b391d392c4421a305454d3cc36d3c58633d12e697530dbeb40188"
+      },
+      {
+        "filename": "macrostrat/carto/4/10/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/10/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 131158,
+        "sha256": "3f0a4d799029223ae2484cb4dc955705916e81bb4ce8e021355fdfc181aaa4ae"
+      },
+      {
+        "filename": "macrostrat/carto/4/10/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/10/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 12870,
+        "sha256": "6d7dbc013569a8b7010d5fdb81046b041cba2a81958739e1ad4c500deafaa369"
+      },
+      {
+        "filename": "macrostrat/carto/4/10/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/10/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 34484,
+        "sha256": "a96de7cf88eee69b525e0fccdbd6e30b4681b7edd852faee71fbfd821178a7c2"
+      },
+      {
+        "filename": "macrostrat/carto/4/10/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/10/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 8577,
+        "sha256": "354aaa20709f5acbb158ef62e832e8fcecfa3d88703c8837aeba555b68260089"
+      },
+      {
+        "filename": "macrostrat/carto/4/11/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/11/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 2464,
+        "sha256": "5b1636a2997692ed6ae7b4e7903aabbe4bceb563822c3abd87ca4552318686f9"
+      },
+      {
+        "filename": "macrostrat/carto/4/11/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/11/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 4507,
+        "sha256": "df6886d1455912887fd6ee52bcd285e6e97ba6b13c0d1db2a83e922aa30674e4"
+      },
+      {
+        "filename": "macrostrat/carto/4/11/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/11/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 1627,
+        "sha256": "578daa13e3f767a451982204aad2301c568cab8320f0f597be2a84a97e629ee1"
+      },
+      {
+        "filename": "macrostrat/carto/4/11/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/11/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 962,
+        "sha256": "1f4635a7629cb3713503867cf04aa43b29bfca2a72fe37fdfedd74aa00b3e266"
+      },
+      {
+        "filename": "macrostrat/carto/4/11/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/11/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 25613,
+        "sha256": "85e4271fcf6d02156f4a8fc0a8600747e5e37d796b9afefa278f1d0510f094c7"
+      },
+      {
+        "filename": "macrostrat/carto/4/11/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/11/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 54702,
+        "sha256": "8dfd1659b12185d2eb2b59591073930f11abcb5f61ec1325916ffea416f69f0a"
+      },
+      {
+        "filename": "macrostrat/carto/4/11/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/11/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 46498,
+        "sha256": "4f58309afc0dbe6792ade26edba3ee191eca5890c18568fa97afddda2d59aa5e"
+      },
+      {
+        "filename": "macrostrat/carto/4/11/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/11/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 27451,
+        "sha256": "328725fdb2ce191d1dfe64d645b382d93dd8553573209d1e677235f5ba31a06e"
+      },
+      {
+        "filename": "macrostrat/carto/4/11/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/11/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 26938,
+        "sha256": "245d65aa6e62d7d15577715ee754328a0a2d696a7246caedf3f3d752d94f27d6"
+      },
+      {
+        "filename": "macrostrat/carto/4/11/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/11/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 11190,
+        "sha256": "4227b6ff8fd00c13f4ff7dba2be0d2452478228d72e780a4761f5b8a094adf3c"
+      },
+      {
+        "filename": "macrostrat/carto/4/11/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/11/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 1022,
+        "sha256": "378ff0e3d372c4e323310bf7e8dcc0be323d5c639790c298b86d51f21f4023ad"
+      },
+      {
+        "filename": "macrostrat/carto/4/11/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/11/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/12/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/12/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 5497,
+        "sha256": "3c59b7b20cba7fb2b4d53be6881cf8182132f672fb5ceae7f0dcebd5995bc2a5"
+      },
+      {
+        "filename": "macrostrat/carto/4/12/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/12/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 15818,
+        "sha256": "1845b760fabe086c01456388de9a5d3754d48da6669b3cf33672af961ae3876b"
+      },
+      {
+        "filename": "macrostrat/carto/4/12/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/12/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/12/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/12/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 1580,
+        "sha256": "69a31e216e8a1f183a10755ccb3828113e49c0c0389e17b0c10d1d89854a9d2f"
+      },
+      {
+        "filename": "macrostrat/carto/4/12/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/12/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 54986,
+        "sha256": "6ef1f051196d30fcc650a87c6c84e34a2de511ebe4a82c33e7a963f709c721e4"
+      },
+      {
+        "filename": "macrostrat/carto/4/12/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/12/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 59815,
+        "sha256": "94f8716b47654e75070e801285eb1fc7baa631d8e577a98cc30a6c864f693c54"
+      },
+      {
+        "filename": "macrostrat/carto/4/12/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/12/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 107477,
+        "sha256": "138ed1d4c3d6ae337e6a7f441f9856d991463c302103e45e8abcff0934d3143b"
+      },
+      {
+        "filename": "macrostrat/carto/4/12/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/12/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 35007,
+        "sha256": "a847c83d4890a17bcc49dc90b23fbdff1e8f1dc132a2a8382223487001aabbd7"
+      },
+      {
+        "filename": "macrostrat/carto/4/12/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/12/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 36593,
+        "sha256": "3b5da9daccf54e0ab98b11daeea00d9449d6fddbb90a50455f074da09012b6aa"
+      },
+      {
+        "filename": "macrostrat/carto/4/12/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/12/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 28148,
+        "sha256": "ba793f3a139b8b5d52b5a374ddc5c421e219d6bf788716e36fa96d7312533ff0"
+      },
+      {
+        "filename": "macrostrat/carto/4/12/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/12/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 6447,
+        "sha256": "e48256d3925d79c8a4810250847d27d8fcfb5753c113b0dd569a11fdf6a6c23b"
+      },
+      {
+        "filename": "macrostrat/carto/4/12/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/12/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/13/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/13/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 5694,
+        "sha256": "08be16d15e1de1f1130846819b694b9b101db0a0ada6a6fc3b4ec1934b0152f8"
+      },
+      {
+        "filename": "macrostrat/carto/4/13/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/13/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 4840,
+        "sha256": "0046520fd6e28361149a055093e0d7c4d19bb7841b962e0757c0dacd4909572d"
+      },
+      {
+        "filename": "macrostrat/carto/4/13/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/13/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/13/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/13/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 1418,
+        "sha256": "a588a8f9642b7b8f1967b36403026a65de8c5ee5af8cdd81f2ea13924de24bb0"
+      },
+      {
+        "filename": "macrostrat/carto/4/13/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/13/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 14979,
+        "sha256": "ad2c986a41a6376dafba698cd6e00a822b43c84b7ab196cd962685ad2ab8dfcf"
+      },
+      {
+        "filename": "macrostrat/carto/4/13/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/13/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 67189,
+        "sha256": "b7e2b05f422c7a9cc76084e657c47830e031a05be53a3c8cf2741923a0832956"
+      },
+      {
+        "filename": "macrostrat/carto/4/13/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/13/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 83346,
+        "sha256": "a423397bfbe4411173e812a07c09225158892f64f5fc7421dad628ef372bb640"
+      },
+      {
+        "filename": "macrostrat/carto/4/13/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/13/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:30+00:00",
+        "bytes": 35622,
+        "sha256": "f12f7b718bdf20eec095ef43f307716d4b8975726d7bda9a0565bc1c3da31ed6"
+      },
+      {
+        "filename": "macrostrat/carto/4/13/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/13/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 34870,
+        "sha256": "058f14b8c30b5ce5348900c76e838539a883fbe5d0990dd88d6f9314d996649b"
+      },
+      {
+        "filename": "macrostrat/carto/4/13/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/13/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 16895,
+        "sha256": "cebfc484beb1881312768a371310e679affa4cddb4f5e6b1030da29a833598a8"
+      },
+      {
+        "filename": "macrostrat/carto/4/13/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/13/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 236471,
+        "sha256": "227ea81e7202f99f86427ed4a41564112fac2ec1f5269b1b22ec625d3e0c67b9"
+      },
+      {
+        "filename": "macrostrat/carto/4/13/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/13/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 314719,
+        "sha256": "fe705ba1d246e4ed5dbded9639d1f71efa38b66d16baffbc1a7fdea8103ba7c1"
+      },
+      {
+        "filename": "macrostrat/carto/4/14/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/14/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 4873,
+        "sha256": "0c25c8fe8c8f086f608817c0f04826b4fd13f623222b3fa57e5519982e6a41e5"
+      },
+      {
+        "filename": "macrostrat/carto/4/14/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/14/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 5121,
+        "sha256": "c87f6b4b09b32e3610d4ea6fe4106c072d5adb0716be515eedf95a6c78fd5cc9"
+      },
+      {
+        "filename": "macrostrat/carto/4/14/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/14/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 38152,
+        "sha256": "f2f6653ad9744447b0bac7784192c927628b465ddbfd196ac0a2b3cae8c1ffd3"
+      },
+      {
+        "filename": "macrostrat/carto/4/14/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/14/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 1342,
+        "sha256": "bb3e405471eb05f322d2274e618a655c5cb1dc6da44ad9b53e19b32e8d9a877f"
+      },
+      {
+        "filename": "macrostrat/carto/4/14/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/14/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 25836,
+        "sha256": "b46cc12815f2f2e05917260d9cfdd098d4890ea8a7a3fcb0b2e44fb33ebb34c8"
+      },
+      {
+        "filename": "macrostrat/carto/4/14/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/14/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 75987,
+        "sha256": "03a8cf1b21ebf5dbe0284d4093c7d3092763190798f82ed82805c1cb87267229"
+      },
+      {
+        "filename": "macrostrat/carto/4/14/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/14/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 180259,
+        "sha256": "bac644e31ff0d619a9312c3a7a9f443d28ad49a95de1b96a016b7a424dddf6c7"
+      },
+      {
+        "filename": "macrostrat/carto/4/14/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/14/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 18166,
+        "sha256": "768a24d9dfb97c0dcf877d222222b70596a4bb6b1de0b048c86cc9191083f57b"
+      },
+      {
+        "filename": "macrostrat/carto/4/14/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/14/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 7606,
+        "sha256": "2d446cc945afa5bc5822b88d294a19497b36887e84f89b93e49ae21e650da8b7"
+      },
+      {
+        "filename": "macrostrat/carto/4/14/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/14/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 1695,
+        "sha256": "4435691b86b1966d3fdd92d52de08cc1b734e3877fec470c7e7546df589e2b12"
+      },
+      {
+        "filename": "macrostrat/carto/4/14/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/14/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 128645,
+        "sha256": "d7e98d063a5b4fffa3c4e5d4c78d7caf0e0e3ce8cf2f42d39206b4185616bc4e"
+      },
+      {
+        "filename": "macrostrat/carto/4/14/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/14/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 220578,
+        "sha256": "db1e7669266857bf7449c1e7f4c5fe1db11bb2f6003df92019fc7db18f2c4f5c"
+      },
+      {
+        "filename": "macrostrat/carto/4/15/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/15/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 3722,
+        "sha256": "a5aa7d871229dc83a524f4b8b3d25bf8e9ef1b1919578f840570f219090396e4"
+      },
+      {
+        "filename": "macrostrat/carto/4/15/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/15/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 4091,
+        "sha256": "850f196e68fe01cff82a703860e1abf157e106de8ddf83933aa98f433f0b8a48"
+      },
+      {
+        "filename": "macrostrat/carto/4/15/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/15/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 10097,
+        "sha256": "da8abea7cb7338047a67becd6c9da82c98e06ab8d034b55b48e2321071e40561"
+      },
+      {
+        "filename": "macrostrat/carto/4/15/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/15/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/15/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/15/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 5544,
+        "sha256": "9984dc94c7cc8dfb701c67f389472757f7f9cc3e4661c97663b4bb9f8706d5ee"
+      },
+      {
+        "filename": "macrostrat/carto/4/15/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/15/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 68694,
+        "sha256": "98b6b4b827daa4ba50a2a4e041302d6ce2136b809c62e6b40aac8eb017fef2cb"
+      },
+      {
+        "filename": "macrostrat/carto/4/15/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/15/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 170413,
+        "sha256": "68794e675ca66f538c71da13ab73f7ac2a21ffe9bfd01e7dbf31696b54574796"
+      },
+      {
+        "filename": "macrostrat/carto/4/15/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/15/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 12107,
+        "sha256": "27cfcbc48c203315b8c128757f756ab0753cb3bd1106e25bf939e0f8e823e2b2"
+      },
+      {
+        "filename": "macrostrat/carto/4/15/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/15/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/15/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/15/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 1273,
+        "sha256": "b8ba2cb9bba593c6a4cd98700ec98bcf720951b9e67d6beafb346f5c7902a9c4"
+      },
+      {
+        "filename": "macrostrat/carto/4/15/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/15/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 7334,
+        "sha256": "02abafb4cbe99c651fd7100ff437ad2dfa22cbe255fae0efc510d0731bbbc534"
+      },
+      {
+        "filename": "macrostrat/carto/4/15/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/15/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:31+00:00",
+        "bytes": 7824,
+        "sha256": "b3784c373b2778eac4abdbe6438be230350cc26cb2367144c36288eaa39dd5a7"
+      },
+      {
+        "filename": "macrostrat/carto/4/2/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/2/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 2680,
+        "sha256": "b90d6caf5bbd64fe9c071988da676010ecab774f1fa3db5ed65cc585f527c515"
+      },
+      {
+        "filename": "macrostrat/carto/4/2/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/2/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 4725,
+        "sha256": "e100f34fda8f6df9e3c43436cbb3ec6b5814d688550d86d68e5e6acfa9b2f78b"
+      },
+      {
+        "filename": "macrostrat/carto/4/2/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/2/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/2/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/2/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/2/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/2/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 35697,
+        "sha256": "2f35417963735bce7f262546c650ddfd3a2e45927b07d17b6cc3f5b419c866dd"
+      },
+      {
+        "filename": "macrostrat/carto/4/2/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/2/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 72673,
+        "sha256": "a4e5aa7c333af1eb2cd6adad5ee4b465b02c437a61f6fb0fe3cc6ba7457a5a7e"
+      },
+      {
+        "filename": "macrostrat/carto/4/2/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/2/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 287090,
+        "sha256": "00a18043fc2887ea8f9da43a3a3d396789e4d8d7c99d4573a437bc77b85a49b2"
+      },
+      {
+        "filename": "macrostrat/carto/4/2/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/2/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 445148,
+        "sha256": "2585cb39c524e3ac987ade0e7471712570f15ad3d28afd28afa3d0a4958743d4"
+      },
+      {
+        "filename": "macrostrat/carto/4/2/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/2/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 283675,
+        "sha256": "fc533571131669617d57f9bf1a8fbcd5d72475ffd421996e885e2ee6032dfc14"
+      },
+      {
+        "filename": "macrostrat/carto/4/2/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/2/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 20756,
+        "sha256": "fdf57c782ae5ce3cf9ae736ad9d900c6be2e7c1d65de0b74483e676f4ab79142"
+      },
+      {
+        "filename": "macrostrat/carto/4/2/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/2/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/2/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/2/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:25+00:00",
+        "bytes": 1034,
+        "sha256": "a4ee416a2f14a1b60b973fe02c3697c1ac5b61767acc34d4e3752b81684f57e2"
+      },
+      {
+        "filename": "macrostrat/carto/4/3/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/3/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 3232,
+        "sha256": "492b21a2b4aa80dbb172f98f9978bb9a397ed96ee1b432520bf8d8555556aff0"
+      },
+      {
+        "filename": "macrostrat/carto/4/3/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/3/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 38546,
+        "sha256": "faf046f32e4e8a6062531dba9020ba9b15e24872b66f4b49b2486dcbe33eb130"
+      },
+      {
+        "filename": "macrostrat/carto/4/3/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/3/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/3/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/3/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/3/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/3/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 110494,
+        "sha256": "88a64083a146510dbc2b49fb5f228992ae5f642c232b304909c309c7c2f069bf"
+      },
+      {
+        "filename": "macrostrat/carto/4/3/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/3/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 119871,
+        "sha256": "3e43761ae5d09cdc353434936c5261e462cf8b655a50293fcfc3cf28c614d1f0"
+      },
+      {
+        "filename": "macrostrat/carto/4/3/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/3/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 287198,
+        "sha256": "aaeb4be66b615f517bee4cba07b124d17eb46f04278bae11ef4f561b65894dda"
+      },
+      {
+        "filename": "macrostrat/carto/4/3/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/3/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 198982,
+        "sha256": "fca6eb51c165b55de33230144033bfb007a0589eada40fd2d12f5a81a4b45973"
+      },
+      {
+        "filename": "macrostrat/carto/4/3/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/3/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 366173,
+        "sha256": "eb523187a60fd77c8a6ba736ce4330ca201b54a8f9fa15c00351e353c87a24a2"
+      },
+      {
+        "filename": "macrostrat/carto/4/3/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/3/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 129688,
+        "sha256": "f8612c4b6ae14eeed6c2e97ca7333b1b212fd6ba21bc6c35768e04accee5599d"
+      },
+      {
+        "filename": "macrostrat/carto/4/3/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/3/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 2369,
+        "sha256": "33ff18e937f8d0425db6a73b9643d01091df3bf649aa0f0f3be69197169c8576"
+      },
+      {
+        "filename": "macrostrat/carto/4/3/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/3/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 1052,
+        "sha256": "057ceb48d55c1bfa3a8fb16ff9900c674d381cf8f610fc77f8e71fe65dc0b807"
+      },
+      {
+        "filename": "macrostrat/carto/4/4/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/4/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 19272,
+        "sha256": "b15e236cb68430e0637094629de2a635c9f63aa8d649c4c11549a7d43c8210f0"
+      },
+      {
+        "filename": "macrostrat/carto/4/4/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/4/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 116997,
+        "sha256": "87af6bb29e923bf2d6d4924737893fec3b49d1d2fcf1f36b8f6dfbd192d2a6fe"
+      },
+      {
+        "filename": "macrostrat/carto/4/4/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/4/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 162745,
+        "sha256": "bf73e04b9f5ddd27a1b8b34ab71d49de4e9e5d129c0edd915ac10bd4cecb28da"
+      },
+      {
+        "filename": "macrostrat/carto/4/4/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/4/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 1742,
+        "sha256": "bca7777c444e2a2d202560bd65957ba092a1d24115fcdf158db80a032bed6aae"
+      },
+      {
+        "filename": "macrostrat/carto/4/4/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/4/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 128781,
+        "sha256": "8e84c5f7ac9e5a8f9f24f54e3d207cfeaf748a5b02d5d286c4fc8c1c7b4ea182"
+      },
+      {
+        "filename": "macrostrat/carto/4/4/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/4/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 178732,
+        "sha256": "1d2bfca1045a56833f7e540d07cf67d62def320ad5f3eec38ecd591bbf19a2ed"
+      },
+      {
+        "filename": "macrostrat/carto/4/4/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/4/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 136156,
+        "sha256": "91f708603ba87ce47060344969aa9f12353e4aac6003c8a0aa1f0b377eb34f4c"
+      },
+      {
+        "filename": "macrostrat/carto/4/4/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/4/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 257939,
+        "sha256": "ca0baacec0532190ccbdb68daae20d632b038d04bfc52c2b40b54df339222203"
+      },
+      {
+        "filename": "macrostrat/carto/4/4/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/4/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:26+00:00",
+        "bytes": 170359,
+        "sha256": "ec44709027f4b669da5f057ba7dc63d03abf7e428bc19d6a5e6b1acde9a442a0"
+      },
+      {
+        "filename": "macrostrat/carto/4/4/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/4/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 316071,
+        "sha256": "75a2def86bf6f6aa93af1b3ca63e62ced18a66868301099beaedd7e094aa9e71"
+      },
+      {
+        "filename": "macrostrat/carto/4/4/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/4/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 185651,
+        "sha256": "086b3a307eed5f7b3e836ae3cb47b9f1a4a285fe47b20d4f7ba7a464fb15b237"
+      },
+      {
+        "filename": "macrostrat/carto/4/4/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/4/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 146749,
+        "sha256": "20a604422b61b44ed135502ac0275791726c44e3c635615b9ca3d379d6381a2f"
+      },
+      {
+        "filename": "macrostrat/carto/4/5/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/5/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 9896,
+        "sha256": "9b6dae19f5ba78c06299eac9f18afdf1e134ce2478483f051550d08278b49460"
+      },
+      {
+        "filename": "macrostrat/carto/4/5/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/5/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 30062,
+        "sha256": "d1c8c4f365b1a4469bd71373a8a89da583224762e34cdfc37f93689e60a8009e"
+      },
+      {
+        "filename": "macrostrat/carto/4/5/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/5/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 29093,
+        "sha256": "38b0f1ca68088d9ee2ffb8befa0a37a1686f4d81dd21ea94dd614f2f1a19ec3b"
+      },
+      {
+        "filename": "macrostrat/carto/4/5/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/5/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 5876,
+        "sha256": "83197018d239a21cadef0fe65f1523178f69d7a6fcd7759b4a3ba883493740b7"
+      },
+      {
+        "filename": "macrostrat/carto/4/5/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/5/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 19865,
+        "sha256": "37004cf6ec57dddf91ab5578eb7b6b3d9543ebdab44c50f42f6ee73894cb61e2"
+      },
+      {
+        "filename": "macrostrat/carto/4/5/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/5/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 73740,
+        "sha256": "6f91070c9ecf07242d5fef5f6ad2567ae89eff295c310383cf40c32fc5370da0"
+      },
+      {
+        "filename": "macrostrat/carto/4/5/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/5/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 119276,
+        "sha256": "7d17480f55ed3816df934c6b17aec89e60ab42edd51ca2fe02723db3edeb67af"
+      },
+      {
+        "filename": "macrostrat/carto/4/5/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/5/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 175242,
+        "sha256": "ff38e9aa0a329b1c960be1c6153161723f7e9db605d1ee5fc50369e8a3f81481"
+      },
+      {
+        "filename": "macrostrat/carto/4/5/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/5/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 141534,
+        "sha256": "0837f783c82269dd374cd8835709fa328aa5a26403cab8683bc2c021c7287eab"
+      },
+      {
+        "filename": "macrostrat/carto/4/5/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/5/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 162133,
+        "sha256": "aa7ec3545b3854b0d976c0413a02b69d9e096e4d8a727f8e15d4add0cff533f0"
+      },
+      {
+        "filename": "macrostrat/carto/4/5/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/5/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 208290,
+        "sha256": "85e2a8639a56d4086865f95132897d35d2bfd8139208f63e46290ab3648b79f7"
+      },
+      {
+        "filename": "macrostrat/carto/4/5/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/5/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 153761,
+        "sha256": "66f691ba17791985a38ee6a9fd4d0d252e212f906dfb382bf39cebed4dffcbda"
+      },
+      {
+        "filename": "macrostrat/carto/4/6/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/6/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 20434,
+        "sha256": "917229d3b44b22e932bcc10bce1caca4d1402a15cceb13955de9c44d58103a03"
+      },
+      {
+        "filename": "macrostrat/carto/4/6/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/6/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 24443,
+        "sha256": "7b5b8a4512fcc6b358bb736dc9e9619d25b76ff390a2b9cdd42feaf80bf93f30"
+      },
+      {
+        "filename": "macrostrat/carto/4/6/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/6/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 1455,
+        "sha256": "226037c990ed87d77ffbf0585358f82744e0ba71f20d6acb6400dbe042b198cf"
+      },
+      {
+        "filename": "macrostrat/carto/4/6/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/6/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 1876,
+        "sha256": "a85de86034f3b54aa1e729abd47511b358b534c3c5a774b09b626f0b9c2999cc"
+      },
+      {
+        "filename": "macrostrat/carto/4/6/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/6/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 21807,
+        "sha256": "aa6b767cab2f834ff7c8e2395f9d4192ce21939f88d0c4c609942f5bcbe38656"
+      },
+      {
+        "filename": "macrostrat/carto/4/6/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/6/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 104158,
+        "sha256": "fc6ba13ab49e70300a699ca99c0d487bb38eddfc5febf79a10d64f91b760f621"
+      },
+      {
+        "filename": "macrostrat/carto/4/6/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/6/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 114087,
+        "sha256": "3d95c586c6c3ce7f67573a46e2078736aa43674f1e238b5f4571da6e00e14518"
+      },
+      {
+        "filename": "macrostrat/carto/4/6/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/6/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 69192,
+        "sha256": "03d4ee18d96cd32a53ad4c817234ec5a29a6569087883e815d0107e46e9ee41a"
+      },
+      {
+        "filename": "macrostrat/carto/4/6/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/6/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 6753,
+        "sha256": "4c45078a22bcb6c19432f2e9de6fdb49ff0aed623c9f336b63d9bc53797e016c"
+      },
+      {
+        "filename": "macrostrat/carto/4/6/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/6/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:27+00:00",
+        "bytes": 1822,
+        "sha256": "f7cc79dd67d5d523a2b94b16e6f14fd7a5c2a16be4c45144b40ee1efaf321b47"
+      },
+      {
+        "filename": "macrostrat/carto/4/6/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/6/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 105940,
+        "sha256": "744271ee43ab177b63a90a758e13f0805bf2be05e67006dbf56dc52a75080a34"
+      },
+      {
+        "filename": "macrostrat/carto/4/6/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/6/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 9398,
+        "sha256": "5e9f159078c93efca16ef797aba0cfe36f941f132f373843bee838f10cef4b5d"
+      },
+      {
+        "filename": "macrostrat/carto/4/7/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/7/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 9457,
+        "sha256": "9917e51102150f25459461e5f1ba9fc6bdcd32eb27d328e4cb74bc7db77818c8"
+      },
+      {
+        "filename": "macrostrat/carto/4/7/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/7/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 25990,
+        "sha256": "655ea62dfa7b5f2f3fa1ee46d8d08124f870eea6c6361e8cd01f5c1be1cc951a"
+      },
+      {
+        "filename": "macrostrat/carto/4/7/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/7/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/7/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/7/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/7/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/7/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 33695,
+        "sha256": "b8f32e29f1ca3d3db5f5c2e5d614eba510612f555ed67906c39e30fbb7b40f78"
+      },
+      {
+        "filename": "macrostrat/carto/4/7/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/7/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 33195,
+        "sha256": "697fcbf9e555d81c638e7e63aa0fb014f850320243508b88a91630f961478895"
+      },
+      {
+        "filename": "macrostrat/carto/4/7/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/7/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 121169,
+        "sha256": "7522f657dfa3d9fed72dc2d2861d656ac95eaf8d48c80f799eef53ba60c96f50"
+      },
+      {
+        "filename": "macrostrat/carto/4/7/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/7/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 247094,
+        "sha256": "0551d2926390c41fd9644b3256529a6d577ada4bfb945dbb49ec330450371013"
+      },
+      {
+        "filename": "macrostrat/carto/4/7/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/7/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 156225,
+        "sha256": "90b3a0caa261f5dca4be7ae18273f62bcb4e9d19f4f9c36cdb22c08b82d668a1"
+      },
+      {
+        "filename": "macrostrat/carto/4/7/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/7/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 87341,
+        "sha256": "5b40134297e5b6658d270987b32d9383e51bec8290ddab03cc99d06e3fdc605b"
+      },
+      {
+        "filename": "macrostrat/carto/4/7/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/7/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 1177,
+        "sha256": "4e7cb0908cc09b808803089df1bb340e1154ec0a15cf300cd908bc41f33e39a5"
+      },
+      {
+        "filename": "macrostrat/carto/4/7/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/7/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/8/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/8/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 5822,
+        "sha256": "fb78ddc505b17a6714fdd52b58611313cf51c23faa94b96c2163421ec6242bfa"
+      },
+      {
+        "filename": "macrostrat/carto/4/8/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/8/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 26838,
+        "sha256": "b5a0b91c3d2b75b8a3d1b72810811a22503b1b49f686ca5c8de9def57ef19d8b"
+      },
+      {
+        "filename": "macrostrat/carto/4/8/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/8/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/8/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/8/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/8/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/8/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 44628,
+        "sha256": "fc099f290d5d5b3755aa82c446bccad0d1a67c44fa2cd3383c0fee920b096796"
+      },
+      {
+        "filename": "macrostrat/carto/4/8/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/8/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 92803,
+        "sha256": "36691a6d7cdd04deac1e2823044d4d1992899367ff4a3b5ef0b91187163f0aec"
+      },
+      {
+        "filename": "macrostrat/carto/4/8/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/8/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 335323,
+        "sha256": "7416200a7e9404ab920863bc7f8c2af1fc781abd69ee9f9863554b20eb1c7c32"
+      },
+      {
+        "filename": "macrostrat/carto/4/8/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/8/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 726412,
+        "sha256": "69d04d1776e474dd23a312dce0024573d4ae3fb0a9885efb80b46e55aa38ab44"
+      },
+      {
+        "filename": "macrostrat/carto/4/8/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/8/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 171030,
+        "sha256": "681a2f8667a789b217f8032123a6557bc76add605c35b6905ea953e26e1c8b56"
+      },
+      {
+        "filename": "macrostrat/carto/4/8/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/8/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 123825,
+        "sha256": "0a4b4af20a7c64d1d36ee8ad0385be1be1d8be012acd59c624fe918c6653a7a5"
+      },
+      {
+        "filename": "macrostrat/carto/4/8/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/8/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:28+00:00",
+        "bytes": 77421,
+        "sha256": "47ed97fad2f8c6c1cd77a29c3be25a679aa3c0a64e400a3cfc310e1c3a679cb6"
+      },
+      {
+        "filename": "macrostrat/carto/4/8/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/8/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 38478,
+        "sha256": "41d3851183f7f59b7078408126c3c93563eb40b6205a86bca59250bb89bac807"
+      },
+      {
+        "filename": "macrostrat/carto/4/9/0.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/9/0.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 3382,
+        "sha256": "22019776faae13167a8c080a91f5ddd142086bba0c867fa226981f344351139f"
+      },
+      {
+        "filename": "macrostrat/carto/4/9/1.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/9/1.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 14199,
+        "sha256": "7b88216b4b7802a31fd452dd958686598f398b5916f7d415f8983b3f0334e615"
+      },
+      {
+        "filename": "macrostrat/carto/4/9/10.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/9/10.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/9/11.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/9/11.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "filename": "macrostrat/carto/4/9/2.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/9/2.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 14191,
+        "sha256": "ea9fdd2983f78ceb025d8bf6ed35027beb3e29290d28b2397c68a6c8095cc24c"
+      },
+      {
+        "filename": "macrostrat/carto/4/9/3.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/9/3.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 133496,
+        "sha256": "6e85bd0b5e67905a6e404c604a67aece95c6cff8ae18ef93a5b293c15047348c"
+      },
+      {
+        "filename": "macrostrat/carto/4/9/4.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/9/4.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 200000,
+        "sha256": "c6d0a05eebc115a350252a56661fc849791bec3211967feeb960068c1c6a6f4f"
+      },
+      {
+        "filename": "macrostrat/carto/4/9/5.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/9/5.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 323357,
+        "sha256": "5b5a0b7892a78b5cc106b0fa010b5953432f904940d8a87c874473a03bd99f28"
+      },
+      {
+        "filename": "macrostrat/carto/4/9/6.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/9/6.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 346751,
+        "sha256": "9a2bff2630926cc3a003ad2a2f247f2eb4ab809cc2e16f9fa6236bb844ae284c"
+      },
+      {
+        "filename": "macrostrat/carto/4/9/7.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/9/7.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 96631,
+        "sha256": "ab3df4027270cd5e8a110f8b64e15c29225b0993038edc76395ea61919d18d98"
+      },
+      {
+        "filename": "macrostrat/carto/4/9/8.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/9/8.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 183175,
+        "sha256": "77c67355c2ee94c27e0103181c3abc87bbc3974bbd5515ffb8db2ea431a6c548"
+      },
+      {
+        "filename": "macrostrat/carto/4/9/9.mvt",
+        "url": "https://tiles.macrostrat.org/carto/4/9/9.mvt",
+        "citation": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+        "downloaded_at": "2026-12-27T20:22:29+00:00",
+        "bytes": 62924,
+        "sha256": "ed563696d3082dfbc9f384763f3238b6cf1bc9c865f2e3f5a2d3255780b767fd"
+      }
+    ]
+  },
+  "methods": {
+    "grid": {
+      "version": 2,
+      "natural_earth_10m_versions": {
+        "land": "5.1.1",
+        "minor_islands": "4.1.0",
+        "admin_0_countries": "5.1.1",
+        "admin_1_states_provinces": "5.1.1"
+      },
+      "h3_versions": {
+        "c": "4.5.0",
+        "python": "4.5.1"
+      },
+      "selection": "All R4 centers >= -60° latitude whose footprints intersect land or minor islands. Each edge has four great-circle subsegments in longitude/latitude, split at ±180°.",
+      "area_km2": "Whole H3 area. Land area separately uses the union of Natural Earth land and minor islands within the grid on a spherical equal-area projection (R = 6371.00718 km).",
+      "land_area_km2": "H3 authalic-sphere cylindrical equal-area intersection with unioned Natural Earth land and minor islands. Interior cells use exact H3 area. Coastal edges use Richardson refinement of 64- and 128-segment great-circle overlays (512 and 1024 below 1 km²).",
+      "administration": "Admin 0 country and US admin 1 state by center, else largest intersecting area for offshore centers. Ties favor later source row. ISO_A3_EH, null for unavailable ISO codes. Minor islands absent from admin polygons may be null.",
+      "holdout_country_iso3": {
+        "chile": [
+          "CHL"
+        ],
+        "peru": [
+          "PER"
+        ],
+        "indonesia_sw_pacific": [
+          "IDN",
+          "PNG",
+          "PHL",
+          "SLB",
+          "FJI",
+          "TLS",
+          "VUT"
+        ],
+        "tethyan_belt": [
+          "TUR",
+          "IRN",
+          "ARM",
+          "AZE",
+          "GEO",
+          "GRC",
+          "BGR",
+          "ROU",
+          "SRB",
+          "MKD",
+          "BIH",
+          "PAK",
+          "AFG"
+        ]
+      },
+      "sw_usa_state_codes": [
+        "US-AZ",
+        "US-NM",
+        "US-NV",
+        "US-UT",
+        "US-CA",
+        "US-CO"
+      ],
+      "spatial_block_id": "H3 resolution 1 parent"
+    },
+    "tectonics": {
+      "boundary_classes": {
+        "convergent": [
+          "CCB",
+          "OCB",
+          "SUB"
+        ],
+        "divergent": [
+          "CRB",
+          "OSR"
+        ],
+        "transform": [
+          "CTF",
+          "OTF"
+        ]
+      },
+      "input": "PB2002 steps give classified boundary geometry. Use STEPCLASS because slip regimes can vary within a single plate pair.",
+      "metric": "BallTree haversine from H3 center to nearest point or densified great-circle vertex.",
+      "sphere_radius_km": 6371.0088,
+      "max_vertex_spacing_km": 2.0,
+      "tect_boundary_density_250km": "Count of unique densified all-type boundary vertices within 250 km, not length.",
+      "tect_plate_code": "Center intersects PB2002 plate polygon after make_valid. Ambiguous or absent codes are null.",
+      "tect_dist_orogen_km": "Zero where the H3 center is inside or on PB2002 orogens. Outside, distance to the rim, omitting artificial antimeridian edges.",
+      "tect_dist_volcano_km": "Nearest Holocene or Pleistocene GVP volcano regardless of tectonic setting. Pleistocene list is preliminary.",
+      "geojson": "Join adjacent steps within each class. Simplify at 0.05 degrees only for display.",
+      "step_ids": 5819,
+      "step_pieces_by_class": {
+        "OTF": 1147,
+        "OSR": 1875,
+        "OCB": 341,
+        "CTF": 457,
+        "CRB": 474,
+        "CCB": 401,
+        "SUB": 1129
+      },
+      "orogen_count": 13,
+      "volcano_counts": {
+        "Holocene": 1206,
+        "Pleistocene": 1458
+      },
+      "plate_features": 54,
+      "plate_count": 52
+    },
+    "accessibility": {
+      "bias_dist_city_km": "Distance to nearest Natural Earth populated place, all ranks.",
+      "bias_dist_coast_km": "Nearest Natural Earth coastline vertex after great-circle densification.",
+      "bias_abs_lat": "Absolute H3 center latitude in degrees.",
+      "metric": "Haversine distance from H3 center using BallTree.",
+      "sphere_radius_km": 6371.0088,
+      "max_vertex_spacing_km": 2.0,
+      "limitations": "Populated places are cartographically selected, not a settlement census.",
+      "source_counts": {
+        "coastline": 4133,
+        "populated_places": 7342
+      }
+    },
+    "topography": {
+      "source": {
+        "dataset": "NOAA ETOPO 2022 v1, ice surface, 60 arc-seconds",
+        "units": "m relative to EGM2008 geoid",
+        "mask": "Native nodata -99999. The global surface includes ocean bathymetry."
+      },
+      "aggregation": {
+        "footprint": "Native pixel centers in full H3 cells (including water in coastal cells), unweighted by latitude. Population standard deviation. No imputation.",
+        "coverage": "Valid pixel count / all pixel centers in cell. Off-grid and nodata are missing.",
+        "gradient": "Centered differences in both axes at valid centers with all four axial neighbors valid. Sphere radius 6371.0088 km, dx scaled by cos(latitude), wrap longitude only. Magnetic nT/km, Bouguer mGal/km.",
+        "terrain": "Slope in degrees = atan(gradient in m/m). Riley TRI in m = sqrt(sum of eight squared neighbor differences), averaged over complete 3x3 windows."
+      },
+      "rasters": {
+        "topography": {
+          "shape": [
+            10800,
+            21600
+          ],
+          "crs": "EPSG:9518",
+          "affine": [
+            0.016666666666666666,
+            0.0,
+            -180.0,
+            0.0,
+            -0.016666666666666666,
+            90.0
+          ],
+          "nodata": "-99999.0",
+          "unit_scale": 1.0,
+          "offset": 0.0,
+          "pixel_count": 61955747,
+          "valid_pixel_count": 61955747,
+          "min_cell_pixels": 322,
+          "max_cell_pixels": 4570
+        }
+      }
+    },
+    "magnetic": {
+      "source": {
+        "dataset": "NOAA EMAG2v3 UpCont, 4 km above WGS84 ellipsoid, 2 arc-minutes",
+        "units": "nT",
+        "registration": "Use the original ASCII pixel centers (10800 x 5400). Validate each index and coordinate, rotate longitude from 0–360 to -180–180 and order latitude north to south. No resampling.",
+        "mask": "Exclude code 999, 99999 nT and nonfinite values. Retain valid zeroes and code 888 (ambiguous survey attribution at boundaries).",
+        "format": "https://www.ngdc.noaa.gov/geomag/data/EMAG2/EMAG2_readme.txt"
+      },
+      "aggregation": {
+        "footprint": "Native pixel centers in full H3 cells (including water in coastal cells), unweighted by latitude. Population standard deviation. No imputation.",
+        "coverage": "Valid pixel count / all pixel centers in cell. Off-grid and nodata are missing.",
+        "gradient": "Centered differences in both axes at valid centers with all four axial neighbors valid. Sphere radius 6371.0088 km, dx scaled by cos(latitude), wrap longitude only. Magnetic nT/km, Bouguer mGal/km.",
+        "terrain": "Slope in degrees = atan(gradient in m/m). Riley TRI in m = sqrt(sum of eight squared neighbor differences), averaged over complete 3x3 windows."
+      },
+      "rasters": {
+        "magnetic": {
+          "shape": [
+            5400,
+            10800
+          ],
+          "crs": "EPSG:4326",
+          "affine": [
+            0.03333333333333333,
+            0.0,
+            -180.0,
+            0.0,
+            -0.03333333333333333,
+            90.0
+          ],
+          "nodata": "nan",
+          "unit_scale": 1.0,
+          "offset": 0.0,
+          "pixel_count": 15488619,
+          "valid_pixel_count": 14280962,
+          "min_cell_pixels": 80,
+          "max_cell_pixels": 1141
+        }
+      }
+    },
+    "gravity": {
+      "source": {
+        "citation": "Bonvalot, S., Briais, A., Kuhn, M., Peyrefitte, A., Vales, N., Biancale, R., Gabalda, G., Moreaux, G., Reinquin, F. & Sarrailh, M. (2012). Global grids: World Gravity Map (WGM2012). Bureau Gravimétrique International. https://doi.org/10.18168/bgi.23",
+        "terms": "BGI supplies WGM2012 for academic purposes. https://bgi.obs-mip.fr/grids-and-models-2/",
+        "units": "mGal, complete spherical Bouguer and surface free-air (Molodenski)",
+        "registration": "Source NetCDF grids are gridline registered at 2 arc-minute spacing. GeoTIFF pixel centers preserve source nodes, with rows reversed north-up. Drop both polar rows and the duplicate -180 longitude. Nonfinite samples remain nodata. No interpolation or gap filling.",
+        "coverage": "Availability in the gravity model, not density of station observations."
+      },
+      "aggregation": {
+        "footprint": "Native pixel centers in full H3 cells (including water in coastal cells), unweighted by latitude. Population standard deviation. No imputation.",
+        "coverage": "Valid pixel count / all pixel centers in cell. Off-grid and nodata are missing.",
+        "gradient": "Centered differences in both axes at valid centers with all four axial neighbors valid. Sphere radius 6371.0088 km, dx scaled by cos(latitude), wrap longitude only. Magnetic nT/km, Bouguer mGal/km.",
+        "terrain": "Slope in degrees = atan(gradient in m/m). Riley TRI in m = sqrt(sum of eight squared neighbor differences), averaged over complete 3x3 windows."
+      },
+      "rasters": {
+        "bouguer": {
+          "shape": [
+            5399,
+            10800
+          ],
+          "crs": "EPSG:4326",
+          "affine": [
+            0.03333333333333333,
+            0.0,
+            -179.98333333333332,
+            0.0,
+            -0.03333333333333333,
+            89.98333333333333
+          ],
+          "nodata": "nan",
+          "unit_scale": 1.0,
+          "offset": 0.0,
+          "pixel_count": 15489052,
+          "valid_pixel_count": 15489052,
+          "min_cell_pixels": 78,
+          "max_cell_pixels": 1141
+        },
+        "freeair": {
+          "shape": [
+            5399,
+            10800
+          ],
+          "crs": "EPSG:4326",
+          "affine": [
+            0.03333333333333333,
+            0.0,
+            -179.98333333333332,
+            0.0,
+            -0.03333333333333333,
+            89.98333333333333
+          ],
+          "nodata": "nan",
+          "unit_scale": 1.0,
+          "offset": 0.0,
+          "pixel_count": 15489052,
+          "valid_pixel_count": 15489052,
+          "min_cell_pixels": 78,
+          "max_cell_pixels": 1141
+        }
+      }
+    },
+    "geology": {
+      "source": "Macrostrat carto, zoom 4. Peters et al. (2018), https://doi.org/10.1029/2018GC007467.",
+      "map": "https://macrostrat.org/docs/data-services",
+      "selection": "Zoom 4 units tiles through row 11 (includes cells extending south of 60 S). Cartographic generalization and source-map scale affect all statistics. Exclude water, ice and placeholders without lithology or numerical age.",
+      "overlay": "Equal-area spherical cylindrical intersections of densified, antimeridian-split H3 cells with MVT polygons clipped to their tile. Repair invalid geometry. Resolve simplification overlaps in favor of smaller clipped units. Include all mapped geology in each whole cell, including any mapped submarine portions along coasts.",
+      "coverage": "Fractions of total cell area. cov_surface_map = mapped geological units, cov_lithology = classifiable lithology, cov_geology = mapped bedrock proxy (classifiable excluding inferred unconsolidated cover), cov_geologic_age = valid paired best_age_top/best_age_bottom.",
+      "lithology": "Use first recognized rock descriptor in lith (name fallback) then lith_type1. Mixed units reflect the leading description, not measured proportions. Fractions use classifiable mapped area only. Dominant lithology and rock class are separate area modes. Igneous is volcanic plus plutonic. Cover is explicit surficial units or Quaternary generic/clastic sediments, a proxy for cover rather than a measure of consolidation.",
+      "age": "Area-weighted mean of mapped younger and older unit bounds separately (Ma), their midpoint, then log1p of the midpoint. Omit units without valid age bounds.",
+      "color": "Unmodified hex color of the largest mapped legend by combined area.",
+      "neighborhood": "Use canonical grid neighbors in grid_disk(h,1). Mean igneous fraction excludes center and nulls. Diversity counts distinct source/legend IDs across center and neighbors. Survey density counts distinct source/map polygon IDs over the same footprint, deduplicating tile seams. Only cov_surface_map=0 implies all geological attributes are null. Measured surface cover and ages can exist without exposed bedrock.",
+      "source_maps": {
+        "2": {
+          "ref_url": "http://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/fulle.web&search1=R=287868",
+          "ref_name": "Arctic",
+          "ref_title": "Geological map of the Arctic",
+          "ref_authors": "J.C. Harrison, M.R. St-Onge, O.V. Petrov, S.I. Strelnikov, B.G. Lopatin, \nF.H. Wilson, S. Tella, D. Paul, T. Lynds, S.P. Shokalsky, C.K. Hults, \nS. Bergman, H.F. Jepsen, and A. Solli",
+          "ref_source": "Geological Survey of Canada Map 2159A",
+          "ref_year": "2011",
+          "ref_isbn": "doi:10.4095/287868"
+        },
+        "7": {
+          "ref_url": "http://pubs.usgs.gov/ds/424/",
+          "ref_name": "GMNA",
+          "ref_title": "Database of the Geologic Map of North America: adapted from the map by J.C. Reed, Jr. and others (2005)",
+          "ref_authors": "Garrity, C.P., and Soller, D.R.,",
+          "ref_source": "U.S. Geological Survey Data Series 424 ",
+          "ref_year": "2009"
+        },
+        "11": {
+          "ref_url": "http://www.ga.gov.au/metadata-gateway/metadata/record/73140/",
+          "ref_name": "Australia 1:2.5M",
+          "ref_title": "Surface Geology of Australia, 1:2 500 000 scale, 2012 edition [Digital Dataset]",
+          "ref_authors": "Raymond, O.L. (editor), Gallagher, R., Highet, L.M.",
+          "ref_source": "Geoscience Australia, Commonwealth of Australia, Canberra",
+          "ref_year": "2012"
+        },
+        "147": {
+          "ref_url": "https://www.bgr.bund.de/EN/Themen/Sammlungen-Grundlagen/GG_geol_Info/Karten/International/Europa/IGME5000/igme5000_node_en.html",
+          "ref_name": "Europe 1:5M",
+          "ref_title": "The 1:5M International Geological Map of Europe and Adjacent Areas: Development and Implementation of a GIS-enabled Concept",
+          "ref_authors": "Asch, K.",
+          "ref_source": "Geologisches Jahrbuch, SA 3",
+          "ref_year": "2003"
+        },
+        "154": {
+          "ref_url": "https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/fulle.web&search1=R=223767",
+          "ref_name": "Generalized Geology of the World",
+          "ref_title": "Generalized geology of the world: bedrock domains and major faults in GIS format: a small-scale world geology map with an extended geological attribute database",
+          "ref_authors": "Chorlton, L.B.",
+          "ref_source": "Geological Survey of Canada, Open File 5529",
+          "ref_year": "2007",
+          "ref_isbn": "doi: 10.4095/223767"
+        },
+        "190": {
+          "ref_url": "http://www.brgm.eu/project/new-edition-of-110000000-geological-map-of-africa",
+          "ref_name": "Africa",
+          "ref_title": "New edition of the 1:10,000,000 geological map of Africa",
+          "ref_authors": "Thiéblemont, D. (ed.)",
+          "ref_source": "CGMW-BRGM",
+          "ref_year": "2016"
+        },
+        "1087": {
+          "ref_url": "https://www.arcgis.com/home/item.html?id=7ecc9e7e0c1f46c8ad44f5e5b476150d",
+          "ref_name": "Geological Map of South America 2018",
+          "ref_title": "Geological Map of South America 2018. Scale 1:5 000 000",
+          "ref_authors": "Gómez, J., Schobbenhaus, C. & Montes, N.E., compilers",
+          "ref_source": "Commission for the Geological Map of the World (CGMW), Colombian Geological Survey and Geological Survey of Brazil",
+          "ref_year": "2019"
+        }
+      }
+    }
+  },
+  "stage_sha256": {
+    "tectonics": "dfa383c2cedc6a6246bba1121be6dae76f1e183174e8c4359bdde88b577a2dce",
+    "accessibility": "515f45cd5f26e3919748b05bcb46e5f85bfb2cb5313c20de8553112b86ea76e0",
+    "topography": "5347e76c8a92549c29e38b935a061f1466ff236b9f8c559be06b6ceafa3a9a86",
+    "magnetic": "b7741f8e054e6dc856451cdc2bf2de1f77410952cbb000a9defa73de2b77c4a3",
+    "gravity": "11b8fa13279f8dc5721c873251cb3652cee19289094c284e1030e1b132063b1c",
+    "geology": "c07479d742cbd8f3e480f5113255c97d9e67ed497f8548f18413bcef304f873e"
+  },
+  "code_sha256": {
+    "build_features.py": "39a2f9dc4db9171a7c91c45c245fbf8a857dcb452a88459ea613b6969ca39621",
+    "build_grid.py": "6c8d6692e921155cd5b488dd30a40272cd57f234236c91d2a0868ca898f89b44",
+    "features/common.py": "095de88790870acf1773cf2aa541384de34db12f745c9a141d8ac09b2a231123",
+    "features/distance.py": "7ccdb16b99052cf56dba7ec853825b146109830036fe1cc979b092d40b9db334",
+    "features/tectonics.py": "ca77f210b0ab3736ecca18c02136a4cc11bfaa867d467902ca88d0033d33c2d3",
+    "uv.lock": "5d8c9ee6ef2a62755eebc1f160a49c3664986ab72f972da8e08119d9141d2fef",
+    "features/accessibility.py": "d9f12ccc30586ee7e0c0ba7f5fd4c2756c77fdfd932e75198ffa158587f2ea35",
+    "features/noaa.py": "2bc96e6161662aa24145145f99572b35ad39ae2e258277bb74b3d744b10962f0",
+    "features/raster.py": "d2119ce6d82e1efb842f5dba1fb300548ab7e622a9b27b712a063bede30c0150",
+    "features/gravity.py": "c9db337d0a3b1ab0e3298577382395f9a8dee658d5146326a40128d4ef10bbef",
+    "features/geology.py": "6cc87df180f25c9365f92cb119158fbb6a89c24ffe0991f24d3f67eb4c461dec",
+    "features/diagnostics.py": "8c813c582678d29b1b197784bfb176b1da313ae3fd28fd88d0c461532759b1dd"
+  },
+  "schema": {
+    "grid": {
+      "h3_index": "string",
+      "lat": "double",
+      "lon": "double",
+      "area_km2": "double",
+      "land_area_km2": "double",
+      "country_iso3": "string",
+      "country_name": "string",
+      "continent": "string",
+      "holdout_region": "string",
+      "spatial_block_id": "string"
+    },
+    "features": {
+      "h3_index": "string",
+      "tect_dist_convergent_km": "float",
+      "tect_dist_divergent_km": "float",
+      "tect_dist_transform_km": "float",
+      "tect_dist_boundary_km": "float",
+      "tect_boundary_density_250km": "int32",
+      "tect_dist_orogen_km": "float",
+      "tect_in_orogen": "int8",
+      "tect_dist_volcano_km": "float",
+      "tect_plate_code": "string",
+      "bias_dist_coast_km": "float",
+      "bias_dist_city_km": "float",
+      "bias_abs_lat": "float",
+      "topo_elev_mean_m": "float",
+      "topo_elev_std_m": "float",
+      "topo_elev_min_m": "float",
+      "topo_elev_max_m": "float",
+      "topo_relief_m": "float",
+      "topo_slope_mean_deg": "float",
+      "topo_tri": "float",
+      "cov_topography": "float",
+      "geophys_mag_mean_nt": "float",
+      "geophys_mag_std_nt": "float",
+      "geophys_mag_abs_max_nt": "float",
+      "geophys_mag_grad_mean": "float",
+      "cov_magnetic": "float",
+      "geophys_grav_bouguer_mean_mgal": "float",
+      "geophys_grav_bouguer_std_mgal": "float",
+      "geophys_grav_grad_mean": "float",
+      "cov_gravity": "float",
+      "geophys_grav_freeair_mean_mgal": "float",
+      "cov_freeair": "float",
+      "geo_dominant_lith": "string",
+      "geo_dominant_rock_class": "string",
+      "geo_map_color_hex": "string",
+      "geo_unit_diversity": "int16",
+      "bias_geology_unit_density": "int32",
+      "geo_frac_plutonic": "float",
+      "geo_frac_volcanic": "float",
+      "geo_frac_igneous": "float",
+      "geo_frac_sedimentary": "float",
+      "geo_frac_metamorphic": "float",
+      "geo_frac_unconsolidated": "float",
+      "geo_neighbor_frac_igneous": "float",
+      "geo_age_min_ma": "float",
+      "geo_age_max_ma": "float",
+      "geo_age_mid_ma": "float",
+      "geo_age_log_ma": "float",
+      "bias_unconsolidated_cover": "float",
+      "cov_surface_map": "float",
+      "cov_lithology": "float",
+      "cov_geology": "float",
+      "cov_geologic_age": "float"
+    }
+  },
+  "tectonic_boundaries": {
+    "bytes": 236254,
+    "sha256": "6a5c3e97c1599f6ff152d037b747a345a618fb9ea8bdcf3102fdf847e6b0e92d",
+    "features": 1486
+  },
+  "coverage": {
+    "global": {
+      "non_null_pct": {
+        "h3_index": 100.0,
+        "lat": 100.0,
+        "lon": 100.0,
+        "area_km2": 100.0,
+        "land_area_km2": 100.0,
+        "country_iso3": 99.424261,
+        "country_name": 99.605311,
+        "continent": 99.605311,
+        "holdout_region": 9.081473,
+        "spatial_block_id": 100.0,
+        "tect_dist_convergent_km": 100.0,
+        "tect_dist_divergent_km": 100.0,
+        "tect_dist_transform_km": 100.0,
+        "tect_dist_boundary_km": 100.0,
+        "tect_boundary_density_250km": 100.0,
+        "tect_dist_orogen_km": 100.0,
+        "tect_in_orogen": 100.0,
+        "tect_dist_volcano_km": 100.0,
+        "tect_plate_code": 100.0,
+        "bias_dist_coast_km": 100.0,
+        "bias_dist_city_km": 100.0,
+        "bias_abs_lat": 100.0,
+        "topo_elev_mean_m": 100.0,
+        "topo_elev_std_m": 100.0,
+        "topo_elev_min_m": 100.0,
+        "topo_elev_max_m": 100.0,
+        "topo_relief_m": 100.0,
+        "topo_slope_mean_deg": 100.0,
+        "topo_tri": 100.0,
+        "cov_topography": 100.0,
+        "geophys_mag_mean_nt": 93.027158,
+        "geophys_mag_std_nt": 93.027158,
+        "geophys_mag_abs_max_nt": 93.027158,
+        "geophys_mag_grad_mean": 92.599879,
+        "cov_magnetic": 100.0,
+        "geophys_grav_bouguer_mean_mgal": 100.0,
+        "geophys_grav_bouguer_std_mgal": 100.0,
+        "geophys_grav_grad_mean": 100.0,
+        "cov_gravity": 100.0,
+        "geophys_grav_freeair_mean_mgal": 100.0,
+        "cov_freeair": 100.0,
+        "geo_dominant_lith": 96.940253,
+        "geo_dominant_rock_class": 96.940253,
+        "geo_map_color_hex": 97.83102,
+        "geo_unit_diversity": 97.83102,
+        "bias_geology_unit_density": 97.83102,
+        "geo_frac_plutonic": 96.940253,
+        "geo_frac_volcanic": 96.940253,
+        "geo_frac_igneous": 96.940253,
+        "geo_frac_sedimentary": 96.940253,
+        "geo_frac_metamorphic": 96.940253,
+        "geo_frac_unconsolidated": 96.940253,
+        "geo_neighbor_frac_igneous": 97.237176,
+        "geo_age_min_ma": 97.83102,
+        "geo_age_max_ma": 97.83102,
+        "geo_age_mid_ma": 97.83102,
+        "geo_age_log_ma": 97.83102,
+        "bias_unconsolidated_cover": 96.940253,
+        "cov_surface_map": 100.0,
+        "cov_lithology": 100.0,
+        "cov_geology": 100.0,
+        "cov_geologic_age": 100.0
+      },
+      "coverage_flags": {
+        "cov_topography": {
+          "cells_positive": 82850,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 82850
+        },
+        "cov_magnetic": {
+          "cells_positive": 77073,
+          "positive_pct": 93.027158,
+          "mean_fraction": 0.89927623,
+          "cells_full": 71253
+        },
+        "cov_gravity": {
+          "cells_positive": 82850,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 82850
+        },
+        "cov_freeair": {
+          "cells_positive": 82850,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 82850
+        },
+        "cov_surface_map": {
+          "cells_positive": 81053,
+          "positive_pct": 97.83102,
+          "mean_fraction": 0.91078732,
+          "cells_full": 31268
+        },
+        "cov_lithology": {
+          "cells_positive": 80315,
+          "positive_pct": 96.940253,
+          "mean_fraction": 0.89373093,
+          "cells_full": 30919
+        },
+        "cov_geology": {
+          "cells_positive": 75209,
+          "positive_pct": 90.777308,
+          "mean_fraction": 0.77394369,
+          "cells_full": 24216
+        },
+        "cov_geologic_age": {
+          "cells_positive": 81053,
+          "positive_pct": 97.83102,
+          "mean_fraction": 0.91078469,
+          "cells_full": 31268
+        }
+      }
+    },
+    "chile": {
+      "non_null_pct": {
+        "h3_index": 100.0,
+        "lat": 100.0,
+        "lon": 100.0,
+        "area_km2": 100.0,
+        "land_area_km2": 100.0,
+        "country_iso3": 100.0,
+        "country_name": 100.0,
+        "continent": 100.0,
+        "holdout_region": 100.0,
+        "spatial_block_id": 100.0,
+        "tect_dist_convergent_km": 100.0,
+        "tect_dist_divergent_km": 100.0,
+        "tect_dist_transform_km": 100.0,
+        "tect_dist_boundary_km": 100.0,
+        "tect_boundary_density_250km": 100.0,
+        "tect_dist_orogen_km": 100.0,
+        "tect_in_orogen": 100.0,
+        "tect_dist_volcano_km": 100.0,
+        "tect_plate_code": 100.0,
+        "bias_dist_coast_km": 100.0,
+        "bias_dist_city_km": 100.0,
+        "bias_abs_lat": 100.0,
+        "topo_elev_mean_m": 100.0,
+        "topo_elev_std_m": 100.0,
+        "topo_elev_min_m": 100.0,
+        "topo_elev_max_m": 100.0,
+        "topo_relief_m": 100.0,
+        "topo_slope_mean_deg": 100.0,
+        "topo_tri": 100.0,
+        "cov_topography": 100.0,
+        "geophys_mag_mean_nt": 87.437186,
+        "geophys_mag_std_nt": 87.437186,
+        "geophys_mag_abs_max_nt": 87.437186,
+        "geophys_mag_grad_mean": 85.762144,
+        "cov_magnetic": 100.0,
+        "geophys_grav_bouguer_mean_mgal": 100.0,
+        "geophys_grav_bouguer_std_mgal": 100.0,
+        "geophys_grav_grad_mean": 100.0,
+        "cov_gravity": 100.0,
+        "geophys_grav_freeair_mean_mgal": 100.0,
+        "cov_freeair": 100.0,
+        "geo_dominant_lith": 98.659966,
+        "geo_dominant_rock_class": 98.659966,
+        "geo_map_color_hex": 98.659966,
+        "geo_unit_diversity": 98.659966,
+        "bias_geology_unit_density": 98.659966,
+        "geo_frac_plutonic": 98.659966,
+        "geo_frac_volcanic": 98.659966,
+        "geo_frac_igneous": 98.659966,
+        "geo_frac_sedimentary": 98.659966,
+        "geo_frac_metamorphic": 98.659966,
+        "geo_frac_unconsolidated": 98.659966,
+        "geo_neighbor_frac_igneous": 98.324958,
+        "geo_age_min_ma": 98.659966,
+        "geo_age_max_ma": 98.659966,
+        "geo_age_mid_ma": 98.659966,
+        "geo_age_log_ma": 98.659966,
+        "bias_unconsolidated_cover": 98.659966,
+        "cov_surface_map": 100.0,
+        "cov_lithology": 100.0,
+        "cov_geology": 100.0,
+        "cov_geologic_age": 100.0
+      },
+      "coverage_flags": {
+        "cov_topography": {
+          "cells_positive": 597,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 597
+        },
+        "cov_magnetic": {
+          "cells_positive": 522,
+          "positive_pct": 87.437186,
+          "mean_fraction": 0.79991962,
+          "cells_full": 430
+        },
+        "cov_gravity": {
+          "cells_positive": 597,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 597
+        },
+        "cov_freeair": {
+          "cells_positive": 597,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 597
+        },
+        "cov_surface_map": {
+          "cells_positive": 589,
+          "positive_pct": 98.659966,
+          "mean_fraction": 0.72320703,
+          "cells_full": 12
+        },
+        "cov_lithology": {
+          "cells_positive": 589,
+          "positive_pct": 98.659966,
+          "mean_fraction": 0.72320703,
+          "cells_full": 12
+        },
+        "cov_geology": {
+          "cells_positive": 584,
+          "positive_pct": 97.822446,
+          "mean_fraction": 0.66989454,
+          "cells_full": 7
+        },
+        "cov_geologic_age": {
+          "cells_positive": 589,
+          "positive_pct": 98.659966,
+          "mean_fraction": 0.72320703,
+          "cells_full": 12
+        }
+      }
+    },
+    "peru": {
+      "non_null_pct": {
+        "h3_index": 100.0,
+        "lat": 100.0,
+        "lon": 100.0,
+        "area_km2": 100.0,
+        "land_area_km2": 100.0,
+        "country_iso3": 100.0,
+        "country_name": 100.0,
+        "continent": 100.0,
+        "holdout_region": 100.0,
+        "spatial_block_id": 100.0,
+        "tect_dist_convergent_km": 100.0,
+        "tect_dist_divergent_km": 100.0,
+        "tect_dist_transform_km": 100.0,
+        "tect_dist_boundary_km": 100.0,
+        "tect_boundary_density_250km": 100.0,
+        "tect_dist_orogen_km": 100.0,
+        "tect_in_orogen": 100.0,
+        "tect_dist_volcano_km": 100.0,
+        "tect_plate_code": 100.0,
+        "bias_dist_coast_km": 100.0,
+        "bias_dist_city_km": 100.0,
+        "bias_abs_lat": 100.0,
+        "topo_elev_mean_m": 100.0,
+        "topo_elev_std_m": 100.0,
+        "topo_elev_min_m": 100.0,
+        "topo_elev_max_m": 100.0,
+        "topo_relief_m": 100.0,
+        "topo_slope_mean_deg": 100.0,
+        "topo_tri": 100.0,
+        "cov_topography": 100.0,
+        "geophys_mag_mean_nt": 86.377246,
+        "geophys_mag_std_nt": 86.377246,
+        "geophys_mag_abs_max_nt": 86.377246,
+        "geophys_mag_grad_mean": 85.179641,
+        "cov_magnetic": 100.0,
+        "geophys_grav_bouguer_mean_mgal": 100.0,
+        "geophys_grav_bouguer_std_mgal": 100.0,
+        "geophys_grav_grad_mean": 100.0,
+        "cov_gravity": 100.0,
+        "geophys_grav_freeair_mean_mgal": 100.0,
+        "cov_freeair": 100.0,
+        "geo_dominant_lith": 99.401198,
+        "geo_dominant_rock_class": 99.401198,
+        "geo_map_color_hex": 99.401198,
+        "geo_unit_diversity": 99.401198,
+        "bias_geology_unit_density": 99.401198,
+        "geo_frac_plutonic": 99.401198,
+        "geo_frac_volcanic": 99.401198,
+        "geo_frac_igneous": 99.401198,
+        "geo_frac_sedimentary": 99.401198,
+        "geo_frac_metamorphic": 99.401198,
+        "geo_frac_unconsolidated": 99.401198,
+        "geo_neighbor_frac_igneous": 99.401198,
+        "geo_age_min_ma": 99.401198,
+        "geo_age_max_ma": 99.401198,
+        "geo_age_mid_ma": 99.401198,
+        "geo_age_log_ma": 99.401198,
+        "bias_unconsolidated_cover": 99.401198,
+        "cov_surface_map": 100.0,
+        "cov_lithology": 100.0,
+        "cov_geology": 100.0,
+        "cov_geologic_age": 100.0
+      },
+      "coverage_flags": {
+        "cov_topography": {
+          "cells_positive": 668,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 668
+        },
+        "cov_magnetic": {
+          "cells_positive": 577,
+          "positive_pct": 86.377246,
+          "mean_fraction": 0.78846412,
+          "cells_full": 457
+        },
+        "cov_gravity": {
+          "cells_positive": 668,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 668
+        },
+        "cov_freeair": {
+          "cells_positive": 668,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 668
+        },
+        "cov_surface_map": {
+          "cells_positive": 664,
+          "positive_pct": 99.401198,
+          "mean_fraction": 0.92963825,
+          "cells_full": 126
+        },
+        "cov_lithology": {
+          "cells_positive": 664,
+          "positive_pct": 99.401198,
+          "mean_fraction": 0.92963825,
+          "cells_full": 126
+        },
+        "cov_geology": {
+          "cells_positive": 637,
+          "positive_pct": 95.359281,
+          "mean_fraction": 0.77457898,
+          "cells_full": 64
+        },
+        "cov_geologic_age": {
+          "cells_positive": 664,
+          "positive_pct": 99.401198,
+          "mean_fraction": 0.92963825,
+          "cells_full": 126
+        }
+      }
+    },
+    "indonesia_sw_pacific": {
+      "non_null_pct": {
+        "h3_index": 100.0,
+        "lat": 100.0,
+        "lon": 100.0,
+        "area_km2": 100.0,
+        "land_area_km2": 100.0,
+        "country_iso3": 100.0,
+        "country_name": 100.0,
+        "continent": 100.0,
+        "holdout_region": 100.0,
+        "spatial_block_id": 100.0,
+        "tect_dist_convergent_km": 100.0,
+        "tect_dist_divergent_km": 100.0,
+        "tect_dist_transform_km": 100.0,
+        "tect_dist_boundary_km": 100.0,
+        "tect_boundary_density_250km": 100.0,
+        "tect_dist_orogen_km": 100.0,
+        "tect_in_orogen": 100.0,
+        "tect_dist_volcano_km": 100.0,
+        "tect_plate_code": 100.0,
+        "bias_dist_coast_km": 100.0,
+        "bias_dist_city_km": 100.0,
+        "bias_abs_lat": 100.0,
+        "topo_elev_mean_m": 100.0,
+        "topo_elev_std_m": 100.0,
+        "topo_elev_min_m": 100.0,
+        "topo_elev_max_m": 100.0,
+        "topo_relief_m": 100.0,
+        "topo_slope_mean_deg": 100.0,
+        "topo_tri": 100.0,
+        "cov_topography": 100.0,
+        "geophys_mag_mean_nt": 92.184447,
+        "geophys_mag_std_nt": 92.184447,
+        "geophys_mag_abs_max_nt": 92.184447,
+        "geophys_mag_grad_mean": 91.481047,
+        "cov_magnetic": 100.0,
+        "geophys_grav_bouguer_mean_mgal": 100.0,
+        "geophys_grav_bouguer_std_mgal": 100.0,
+        "geophys_grav_grad_mean": 100.0,
+        "cov_gravity": 100.0,
+        "geophys_grav_freeair_mean_mgal": 100.0,
+        "cov_freeair": 100.0,
+        "geo_dominant_lith": 91.793669,
+        "geo_dominant_rock_class": 91.793669,
+        "geo_map_color_hex": 91.871825,
+        "geo_unit_diversity": 91.871825,
+        "bias_geology_unit_density": 91.871825,
+        "geo_frac_plutonic": 91.793669,
+        "geo_frac_volcanic": 91.793669,
+        "geo_frac_igneous": 91.793669,
+        "geo_frac_sedimentary": 91.793669,
+        "geo_frac_metamorphic": 91.793669,
+        "geo_frac_unconsolidated": 91.793669,
+        "geo_neighbor_frac_igneous": 91.481047,
+        "geo_age_min_ma": 91.871825,
+        "geo_age_max_ma": 91.871825,
+        "geo_age_mid_ma": 91.871825,
+        "geo_age_log_ma": 91.871825,
+        "bias_unconsolidated_cover": 91.793669,
+        "cov_surface_map": 100.0,
+        "cov_lithology": 100.0,
+        "cov_geology": 100.0,
+        "cov_geologic_age": 100.0
+      },
+      "coverage_flags": {
+        "cov_topography": {
+          "cells_positive": 2559,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 2559
+        },
+        "cov_magnetic": {
+          "cells_positive": 2359,
+          "positive_pct": 92.184447,
+          "mean_fraction": 0.86577358,
+          "cells_full": 2034
+        },
+        "cov_gravity": {
+          "cells_positive": 2559,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 2559
+        },
+        "cov_freeair": {
+          "cells_positive": 2559,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 2559
+        },
+        "cov_surface_map": {
+          "cells_positive": 2351,
+          "positive_pct": 91.871825,
+          "mean_fraction": 0.56009135,
+          "cells_full": 686
+        },
+        "cov_lithology": {
+          "cells_positive": 2349,
+          "positive_pct": 91.793669,
+          "mean_fraction": 0.56008111,
+          "cells_full": 686
+        },
+        "cov_geology": {
+          "cells_positive": 2326,
+          "positive_pct": 90.894881,
+          "mean_fraction": 0.5550862,
+          "cells_full": 685
+        },
+        "cov_geologic_age": {
+          "cells_positive": 2351,
+          "positive_pct": 91.871825,
+          "mean_fraction": 0.56009135,
+          "cells_full": 686
+        }
+      }
+    },
+    "sw_usa": {
+      "non_null_pct": {
+        "h3_index": 100.0,
+        "lat": 100.0,
+        "lon": 100.0,
+        "area_km2": 100.0,
+        "land_area_km2": 100.0,
+        "country_iso3": 100.0,
+        "country_name": 100.0,
+        "continent": 100.0,
+        "holdout_region": 100.0,
+        "spatial_block_id": 100.0,
+        "tect_dist_convergent_km": 100.0,
+        "tect_dist_divergent_km": 100.0,
+        "tect_dist_transform_km": 100.0,
+        "tect_dist_boundary_km": 100.0,
+        "tect_boundary_density_250km": 100.0,
+        "tect_dist_orogen_km": 100.0,
+        "tect_in_orogen": 100.0,
+        "tect_dist_volcano_km": 100.0,
+        "tect_plate_code": 100.0,
+        "bias_dist_coast_km": 100.0,
+        "bias_dist_city_km": 100.0,
+        "bias_abs_lat": 100.0,
+        "topo_elev_mean_m": 100.0,
+        "topo_elev_std_m": 100.0,
+        "topo_elev_min_m": 100.0,
+        "topo_elev_max_m": 100.0,
+        "topo_relief_m": 100.0,
+        "topo_slope_mean_deg": 100.0,
+        "topo_tri": 100.0,
+        "cov_topography": 100.0,
+        "geophys_mag_mean_nt": 100.0,
+        "geophys_mag_std_nt": 100.0,
+        "geophys_mag_abs_max_nt": 100.0,
+        "geophys_mag_grad_mean": 100.0,
+        "cov_magnetic": 100.0,
+        "geophys_grav_bouguer_mean_mgal": 100.0,
+        "geophys_grav_bouguer_std_mgal": 100.0,
+        "geophys_grav_grad_mean": 100.0,
+        "cov_gravity": 100.0,
+        "geophys_grav_freeair_mean_mgal": 100.0,
+        "cov_freeair": 100.0,
+        "geo_dominant_lith": 100.0,
+        "geo_dominant_rock_class": 100.0,
+        "geo_map_color_hex": 100.0,
+        "geo_unit_diversity": 100.0,
+        "bias_geology_unit_density": 100.0,
+        "geo_frac_plutonic": 100.0,
+        "geo_frac_volcanic": 100.0,
+        "geo_frac_igneous": 100.0,
+        "geo_frac_sedimentary": 100.0,
+        "geo_frac_metamorphic": 100.0,
+        "geo_frac_unconsolidated": 100.0,
+        "geo_neighbor_frac_igneous": 100.0,
+        "geo_age_min_ma": 100.0,
+        "geo_age_max_ma": 100.0,
+        "geo_age_mid_ma": 100.0,
+        "geo_age_log_ma": 100.0,
+        "bias_unconsolidated_cover": 100.0,
+        "cov_surface_map": 100.0,
+        "cov_lithology": 100.0,
+        "cov_geology": 100.0,
+        "cov_geologic_age": 100.0
+      },
+      "coverage_flags": {
+        "cov_topography": {
+          "cells_positive": 949,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 949
+        },
+        "cov_magnetic": {
+          "cells_positive": 949,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 949
+        },
+        "cov_gravity": {
+          "cells_positive": 949,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 949
+        },
+        "cov_freeair": {
+          "cells_positive": 949,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 949
+        },
+        "cov_surface_map": {
+          "cells_positive": 949,
+          "positive_pct": 100.0,
+          "mean_fraction": 0.9605269,
+          "cells_full": 53
+        },
+        "cov_lithology": {
+          "cells_positive": 949,
+          "positive_pct": 100.0,
+          "mean_fraction": 0.9605269,
+          "cells_full": 53
+        },
+        "cov_geology": {
+          "cells_positive": 948,
+          "positive_pct": 99.894626,
+          "mean_fraction": 0.74574373,
+          "cells_full": 41
+        },
+        "cov_geologic_age": {
+          "cells_positive": 949,
+          "positive_pct": 100.0,
+          "mean_fraction": 0.9605269,
+          "cells_full": 53
+        }
+      }
+    },
+    "tethyan_belt": {
+      "non_null_pct": {
+        "h3_index": 100.0,
+        "lat": 100.0,
+        "lon": 100.0,
+        "area_km2": 100.0,
+        "land_area_km2": 100.0,
+        "country_iso3": 100.0,
+        "country_name": 100.0,
+        "continent": 100.0,
+        "holdout_region": 100.0,
+        "spatial_block_id": 100.0,
+        "tect_dist_convergent_km": 100.0,
+        "tect_dist_divergent_km": 100.0,
+        "tect_dist_transform_km": 100.0,
+        "tect_dist_boundary_km": 100.0,
+        "tect_boundary_density_250km": 100.0,
+        "tect_dist_orogen_km": 100.0,
+        "tect_in_orogen": 100.0,
+        "tect_dist_volcano_km": 100.0,
+        "tect_plate_code": 100.0,
+        "bias_dist_coast_km": 100.0,
+        "bias_dist_city_km": 100.0,
+        "bias_abs_lat": 100.0,
+        "topo_elev_mean_m": 100.0,
+        "topo_elev_std_m": 100.0,
+        "topo_elev_min_m": 100.0,
+        "topo_elev_max_m": 100.0,
+        "topo_relief_m": 100.0,
+        "topo_slope_mean_deg": 100.0,
+        "topo_tri": 100.0,
+        "cov_topography": 100.0,
+        "geophys_mag_mean_nt": 88.295165,
+        "geophys_mag_std_nt": 88.295165,
+        "geophys_mag_abs_max_nt": 88.295165,
+        "geophys_mag_grad_mean": 87.495456,
+        "cov_magnetic": 100.0,
+        "geophys_grav_bouguer_mean_mgal": 100.0,
+        "geophys_grav_bouguer_std_mgal": 100.0,
+        "geophys_grav_grad_mean": 100.0,
+        "cov_gravity": 100.0,
+        "geophys_grav_freeair_mean_mgal": 100.0,
+        "cov_freeair": 100.0,
+        "geo_dominant_lith": 94.947292,
+        "geo_dominant_rock_class": 94.947292,
+        "geo_map_color_hex": 99.672846,
+        "geo_unit_diversity": 99.672846,
+        "bias_geology_unit_density": 99.672846,
+        "geo_frac_plutonic": 94.947292,
+        "geo_frac_volcanic": 94.947292,
+        "geo_frac_igneous": 94.947292,
+        "geo_frac_sedimentary": 94.947292,
+        "geo_frac_metamorphic": 94.947292,
+        "geo_frac_unconsolidated": 94.947292,
+        "geo_neighbor_frac_igneous": 97.455471,
+        "geo_age_min_ma": 99.672846,
+        "geo_age_max_ma": 99.672846,
+        "geo_age_mid_ma": 99.672846,
+        "geo_age_log_ma": 99.672846,
+        "bias_unconsolidated_cover": 94.947292,
+        "cov_surface_map": 100.0,
+        "cov_lithology": 100.0,
+        "cov_geology": 100.0,
+        "cov_geologic_age": 100.0
+      },
+      "coverage_flags": {
+        "cov_topography": {
+          "cells_positive": 2751,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 2751
+        },
+        "cov_magnetic": {
+          "cells_positive": 2429,
+          "positive_pct": 88.295165,
+          "mean_fraction": 0.81655542,
+          "cells_full": 2031
+        },
+        "cov_gravity": {
+          "cells_positive": 2751,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 2751
+        },
+        "cov_freeair": {
+          "cells_positive": 2751,
+          "positive_pct": 100.0,
+          "mean_fraction": 1.0,
+          "cells_full": 2751
+        },
+        "cov_surface_map": {
+          "cells_positive": 2742,
+          "positive_pct": 99.672846,
+          "mean_fraction": 0.93083742,
+          "cells_full": 1155
+        },
+        "cov_lithology": {
+          "cells_positive": 2612,
+          "positive_pct": 94.947292,
+          "mean_fraction": 0.7468347,
+          "cells_full": 1133
+        },
+        "cov_geology": {
+          "cells_positive": 2612,
+          "positive_pct": 94.947292,
+          "mean_fraction": 0.74469676,
+          "cells_full": 1133
+        },
+        "cov_geologic_age": {
+          "cells_positive": 2742,
+          "positive_pct": 99.672846,
+          "mean_fraction": 0.93083742,
+          "cells_full": 1155
+        }
+      }
+    }
+  },
+  "geological_signal": {
+    "population": "One vote per distinct H3 cell. USGS includes prospects. Deposit-only subset uses the Phase 1 inferred status. All land includes known cells. Other land is unlabeled, not barren. Nulls omitted per feature.",
+    "comparison": {
+      "tect_dist_convergent_km": {
+        "usgs_cells": {
+          "n": 1415,
+          "mean": 676.4640670125982,
+          "median": 428.2947692871094
+        },
+        "all_land": {
+          "n": 82850,
+          "mean": 1346.199653506157,
+          "median": 1157.0953369140625
+        },
+        "other_land": {
+          "n": 81435,
+          "mean": 1357.8368593130997,
+          "median": 1175.9051513671875
+        },
+        "deposit_status_only": {
+          "n": 589,
+          "mean": 708.5197767620378,
+          "median": 415.4059143066406
+        }
+      },
+      "tect_in_orogen": {
+        "usgs_cells": {
+          "n": 1415,
+          "mean": 0.46996466431095407,
+          "median": 0.0
+        },
+        "all_land": {
+          "n": 82850,
+          "mean": 0.16108630054315026,
+          "median": 0.0
+        },
+        "other_land": {
+          "n": 81435,
+          "mean": 0.15571928531958004,
+          "median": 0.0
+        },
+        "deposit_status_only": {
+          "n": 589,
+          "mean": 0.4312393887945671,
+          "median": 0.0
+        }
+      },
+      "topo_elev_mean_m": {
+        "usgs_cells": {
+          "n": 1415,
+          "mean": 1171.3995380085685,
+          "median": 957.5651245117188
+        },
+        "all_land": {
+          "n": 82850,
+          "mean": 557.8805692340039,
+          "median": 329.5452423095703
+        },
+        "other_land": {
+          "n": 81435,
+          "mean": 547.2201733254141,
+          "median": 325.2171325683594
+        },
+        "deposit_status_only": {
+          "n": 589,
+          "mean": 1292.927659732579,
+          "median": 952.3440551757812
+        }
+      },
+      "topo_relief_m": {
+        "usgs_cells": {
+          "n": 1415,
+          "mean": 1329.524121864777,
+          "median": 1164.05322265625
+        },
+        "all_land": {
+          "n": 82850,
+          "mean": 614.6392973705279,
+          "median": 275.66224670410156
+        },
+        "other_land": {
+          "n": 81435,
+          "mean": 602.2175864764484,
+          "median": 267.6572265625
+        },
+        "deposit_status_only": {
+          "n": 589,
+          "mean": 1412.2915281415592,
+          "median": 1289.23583984375
+        }
+      },
+      "geo_frac_igneous": {
+        "usgs_cells": {
+          "n": 1410,
+          "mean": 0.49318818663022357,
+          "median": 0.482771173119545
+        },
+        "all_land": {
+          "n": 80315,
+          "mean": 0.22314454939752978,
+          "median": 0.0
+        },
+        "other_land": {
+          "n": 78905,
+          "mean": 0.2183189803144793,
+          "median": 0.0
+        },
+        "deposit_status_only": {
+          "n": 588,
+          "mean": 0.49792836383600847,
+          "median": 0.48362718522548676
+        }
+      },
+      "geophys_grav_bouguer_mean_mgal": {
+        "usgs_cells": {
+          "n": 1415,
+          "mean": 34.05937785125558,
+          "median": 37.49155044555664
+        },
+        "all_land": {
+          "n": 82850,
+          "mean": 69.81018019778946,
+          "median": 80.61468505859375
+        },
+        "other_land": {
+          "n": 81435,
+          "mean": 70.43137974737313,
+          "median": 80.93900299072266
+        },
+        "deposit_status_only": {
+          "n": 589,
+          "mean": 29.50968190898616,
+          "median": 35.247711181640625
+        }
+      },
+      "geophys_mag_std_nt": {
+        "usgs_cells": {
+          "n": 1370,
+          "mean": 53.72409574748391,
+          "median": 38.0552864074707
+        },
+        "all_land": {
+          "n": 77073,
+          "mean": 43.767038259186975,
+          "median": 25.04746437072754
+        },
+        "other_land": {
+          "n": 75703,
+          "mean": 43.586845020359355,
+          "median": 24.82969856262207
+        },
+        "deposit_status_only": {
+          "n": 567,
+          "mean": 49.8170383623563,
+          "median": 34.103355407714844
+        }
+      }
+    },
+    "convergent_distance_check": {
+      "test": "One-sided Mann-Whitney U, known USGS vs all other cells (known closer).",
+      "u": 32666521.5,
+      "p": 1.835552513013326e-172,
+      "probability_known_closer_half_ties": 0.7165115623659617,
+      "within_block_sensitivity": {
+        "test": "One-sided paired Wilcoxon on median distance differences, one vote per H3 R1 block containing both groups (known minus other).",
+        "blocks": 169,
+        "median_difference_km": -17.257789611816406,
+        "p": 0.07313567397727853
+      },
+      "warning": "Global ranks ignore spatial autocorrelation and discovery bias. These checks describe association only and do not measure out-of-region skill."
+    }
+  },
+  "features_sha256": "acf6d5fdd0cda84219e9fbdcbb17a25f4089e244b9a8e83888ae98ffdb15133b"
+}

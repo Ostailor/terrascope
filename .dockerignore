@@ -1,0 +1,18 @@
+# Root context: include only serving code, loader and published artifacts.
+**
+!backend/pyproject.toml
+!backend/uv.lock
+!backend/app/**/*.py
+!pipeline/load_postgis.py
+!pipeline/sql/postgis_schema.sql
+!data/processed/*.json
+!data/processed/*.parquet
+!data/processed/*.index
+!data/processed/*.zip
+!data/processed/*.geojson
+!data/processed/layers/*.png
+!data/provenance/*.json
+!data/provenance/history/*.json
+data/**/.*
+**/__pycache__
+**/.ruff_cache

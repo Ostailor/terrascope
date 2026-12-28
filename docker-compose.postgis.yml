@@ -1,0 +1,21 @@
+name: terrascope
+services:
+  postgis:
+    image: postgis/postgis:16-3.7
+    platform: linux/amd64
+    environment:
+      POSTGRES_DB: terrascope
+      POSTGRES_USER: terrascope
+      # PostgreSQL refuses to initialize without a password.
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgis_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "terrascope", "-d", "terrascope"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  postgis_data:

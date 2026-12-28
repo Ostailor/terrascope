@@ -1,0 +1,183 @@
+.similarity-mode {
+  --drawer: clamp(370px, 29vw, 425px);
+}
+.landmarks,
+.landmarks button,
+.orbit-key strong,
+.orbit-key div,
+.orbit-key span,
+.find-similar,
+.local-analogs div {
+  display: flex;
+  align-items: center;
+}
+.landmarks {
+  position: relative;
+  z-index: 3;
+  padding: 12px var(--margin);
+  background: linear-gradient(#050913bb, transparent);
+  gap: 8px;
+  overflow: auto;
+  scrollbar-width: none;
+  white-space: nowrap;
+}
+.landmarks strong {
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.11em;
+  color: #a6b6ca;
+  margin-right: 10px;
+}
+.landmarks button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #9bbde326;
+  color: #dfebf5;
+  background: #0b131fd9;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 520;
+}
+.landmarks button small {
+  font-size: 11.5px;
+  color: #9caebe;
+  font-weight: 420;
+}
+.landmarks button:hover {
+  border-color: #7ed6fb66;
+  background: #152132;
+}
+.landmarks button[aria-pressed="true"],
+.similarity-mode .orbit-action {
+  color: #74e6fa;
+  background: #0d2a36e6;
+  border-color: #47e9fa60;
+}
+.landmarks button[aria-pressed="true"] small {
+  color: #99c6d1;
+}
+.orbit-key {
+  position: absolute;
+  left: var(--margin);
+  bottom: 127px;
+  padding: 14px 16px;
+  color: #d5dfeb;
+}
+.orbit-key strong {
+  color: var(--ink);
+  font-weight: 560;
+  gap: 8px;
+  font-size: 13px;
+}
+.orbit-key strong svg {
+  color: #54d5ed;
+}
+.orbit-key div {
+  gap: 15px;
+  margin-block: 11px 8px;
+  font-size: 11px;
+}
+.orbit-key span {
+  gap: 6px;
+}
+.orbit-key span::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #22d3ee;
+  box-shadow: 0 0 7px #22d3ee77;
+}
+.orbit-key span:nth-child(2)::before {
+  background: #f59e0b;
+  box-shadow: 0 0 7px #f59e0b88;
+}
+.orbit-key span:nth-child(3)::before {
+  background: #34d399;
+  box-shadow: 0 0 7px #34d39988;
+}
+.orbit-key p {
+  font-size: 11px;
+  color: var(--muted);
+}
+.find-similar {
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  border: 1px solid #50d6f54a;
+  background: #22d3ee0e;
+  color: #7ce6f6;
+  font-weight: 520;
+  font-size: 12.5px;
+  border-radius: 8px;
+  padding: 10px 8px;
+}
+.find-similar:hover,
+.local-analogs div button:hover {
+  background: #22d3ee24;
+}
+.local-analogs p {
+  color: #a5cee2;
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+.local-analogs div {
+  gap: 10px;
+  padding-block: 7px;
+  font-size: 12px;
+}
+.local-analogs div small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+}
+.local-analogs div b {
+  font-weight: 500;
+  color: #7de7f7;
+  margin-left: auto;
+}
+.local-analogs div button {
+  font-size: 11.5px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  padding: 5px 9px;
+}
+.local-analogs .find-similar {
+  margin-top: 7px;
+}
+@media (max-width: 1170px) {
+  .landmarks strong {
+    display: none;
+  }
+  .landmarks button {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
+@media (max-height: 805px) {
+  .orbit-key {
+    bottom: 112px;
+  }
+  .landmarks {
+    padding-block: 9px;
+  }
+}
+@media (max-width: 680px) {
+  .orbit-key {
+    bottom: 109px;
+    padding: 8px 14px;
+  }
+  .orbit-key p,
+  .orbit-key strong,
+  .similarity-mode.expanded .orbit-key {
+    display: none;
+  }
+  .orbit-key div {
+    margin: 4px;
+  }
+  .similarity-mode .drawer,
+  .similarity-mode .open-drawer {
+    top: 160px;
+  }
+}

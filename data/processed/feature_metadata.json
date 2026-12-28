@@ -1,0 +1,224 @@
+{
+  "tect_dist_boundary_km": {
+    "label": "Distance to a plate boundary",
+    "domain": "Tectonic environment",
+    "unit": "km",
+    "description": "Proximity to any modern plate margin gives context for deformation and magmatism."
+  },
+  "tect_dist_convergent_km": {
+    "label": "Distance to a convergent margin",
+    "domain": "Tectonic environment",
+    "unit": "km",
+    "description": "Modern convergence marks potential settings for subduction-related magmatic arcs that host porphyry copper systems."
+  },
+  "tect_dist_divergent_km": {
+    "label": "Distance to a divergent margin",
+    "domain": "Tectonic environment",
+    "unit": "km",
+    "description": "Proximity to a rift or spreading ridge helps distinguish extensional magmatism from arc magmatism."
+  },
+  "tect_dist_transform_km": {
+    "label": "Distance to a transform margin",
+    "domain": "Tectonic environment",
+    "unit": "km",
+    "description": "Nearby transform boundaries indicate regional shear that can influence the location of intrusions."
+  },
+  "tect_dist_orogen_km": {
+    "label": "Distance to an orogenic belt",
+    "domain": "Tectonic environment",
+    "unit": "km",
+    "description": "Distance to a belt of crustal deformation and uplift is zero inside the mapped belt."
+  },
+  "tect_in_orogen": {
+    "label": "Within an orogenic belt",
+    "domain": "Tectonic environment",
+    "unit": "binary",
+    "description": "A value of one places the cell center in a mountain-building belt where deformation can expose intrusive systems."
+  },
+  "tect_boundary_density_250km": {
+    "label": "Plate boundary density within 250 km",
+    "domain": "Tectonic environment",
+    "unit": "vertices",
+    "description": "The count of densified boundary vertices indicates the extent of nearby plate margins and junctions."
+  },
+  "tect_dist_volcano_km": {
+    "label": "Distance to a Quaternary volcano",
+    "domain": "Tectonic environment",
+    "unit": "km",
+    "description": "The nearest cataloged Holocene or Pleistocene volcano locates recent magmatism, which may overlie older intrusive systems."
+  },
+  "geo_frac_plutonic": {
+    "label": "Plutonic rock fraction",
+    "domain": "Rock composition & geology",
+    "unit": "fraction",
+    "description": "The share of classified area mapped as plutonic rock indicates exposure of intrusive complexes."
+  },
+  "geo_frac_volcanic": {
+    "label": "Volcanic rock fraction",
+    "domain": "Rock composition & geology",
+    "unit": "fraction",
+    "description": "Volcanic rocks can preserve the upper parts of a magmatic arc above concealed intrusions."
+  },
+  "geo_frac_igneous": {
+    "label": "Igneous rock fraction",
+    "domain": "Rock composition & geology",
+    "unit": "fraction",
+    "description": "The combined volcanic and plutonic share measures the mapped extent of magmatic activity."
+  },
+  "geo_frac_sedimentary": {
+    "label": "Sedimentary rock fraction",
+    "domain": "Rock composition & geology",
+    "unit": "fraction",
+    "description": "Sedimentary country rocks can host mineralization along contacts with copper-bearing intrusions."
+  },
+  "geo_frac_metamorphic": {
+    "label": "Metamorphic rock fraction",
+    "domain": "Rock composition & geology",
+    "unit": "fraction",
+    "description": "Exposed metamorphic rocks can indicate deep erosion or older basement cut by younger intrusions."
+  },
+  "geo_frac_unconsolidated": {
+    "label": "Unconsolidated cover fraction",
+    "domain": "Rock composition & geology",
+    "unit": "fraction",
+    "description": "Mapped or inferred loose sediment can conceal altered bedrock and intrusive contacts."
+  },
+  "geo_neighbor_frac_igneous": {
+    "label": "Igneous fraction in adjacent cells",
+    "domain": "Rock composition & geology",
+    "unit": "fraction",
+    "description": "Mean igneous exposure in the first ring of neighbors indicates whether nearby magmatic rocks extend beyond the cell."
+  },
+  "geo_age_min_ma": {
+    "label": "Mean younger age bound",
+    "domain": "Geological formation age",
+    "unit": "Ma",
+    "description": "The area-weighted younger limits of mapped units help identify recent cover or younger episodes of magmatism."
+  },
+  "geo_age_max_ma": {
+    "label": "Mean older age bound",
+    "domain": "Geological formation age",
+    "unit": "Ma",
+    "description": "The area-weighted older limits of mapped units give context for inherited basement and host rocks."
+  },
+  "geo_age_mid_ma": {
+    "label": "Mean mapped rock age",
+    "domain": "Geological formation age",
+    "unit": "Ma",
+    "description": "The midpoint of the mapped age bounds describes the surface geology and may differ from the mineralization age."
+  },
+  "geo_age_log_ma": {
+    "label": "Logarithmic mapped rock age",
+    "domain": "Geological formation age",
+    "unit": "ln(1 + age in Ma)",
+    "description": "The natural log of one plus the midpoint age emphasizes differences among younger geological units."
+  },
+  "geo_unit_diversity": {
+    "label": "Geologic unit diversity",
+    "domain": "Rock composition & geology",
+    "unit": "units",
+    "description": "Distinct map units in the cell and adjacent cells indicate possible rock contacts and depend on map scale."
+  },
+  "geo_dominant_lith": {
+    "label": "Dominant lithology",
+    "domain": "Rock composition & geology",
+    "unit": "category",
+    "description": "The most extensive classified lithology helps distinguish intrusive compositions and potential host rocks."
+  },
+  "geo_dominant_rock_class": {
+    "label": "Dominant rock class",
+    "domain": "Rock composition & geology",
+    "unit": "category",
+    "description": "The most extensive rock family summarizes whether the surface exposes intrusive rocks, volcanic sequences or other hosts."
+  },
+  "topo_elev_mean_m": {
+    "label": "Mean surface elevation",
+    "domain": "Topography & erosion",
+    "unit": "m",
+    "description": "Mean elevation provides regional context for uplift and erosion of mineralized arcs."
+  },
+  "topo_elev_std_m": {
+    "label": "Elevation standard deviation",
+    "domain": "Topography & erosion",
+    "unit": "m",
+    "description": "Elevation variability measures terrain dissection that can expose different levels of an intrusive system."
+  },
+  "topo_elev_min_m": {
+    "label": "Minimum surface elevation",
+    "domain": "Topography & erosion",
+    "unit": "m",
+    "description": "The lowest sampled surface can indicate deep valleys or submerged terrain in coastal arc settings."
+  },
+  "topo_elev_max_m": {
+    "label": "Maximum surface elevation",
+    "domain": "Topography & erosion",
+    "unit": "m",
+    "description": "High peaks can mark uplifted ranges or volcanic edifices associated with magmatic belts."
+  },
+  "topo_relief_m": {
+    "label": "Local relief",
+    "domain": "Topography & erosion",
+    "unit": "m",
+    "description": "The elevation range indicates how much vertical section erosion may have exposed."
+  },
+  "topo_slope_mean_deg": {
+    "label": "Mean terrain slope",
+    "domain": "Topography & erosion",
+    "unit": "degrees",
+    "description": "Steep terrain can influence erosion, bedrock exposure and the retention of weathered copper minerals."
+  },
+  "topo_tri": {
+    "label": "Terrain ruggedness",
+    "domain": "Topography & erosion",
+    "unit": "m",
+    "description": "The mean Riley ruggedness index measures local elevation contrasts across adjacent pixels that can reflect differential erosion."
+  },
+  "geophys_mag_mean_nt": {
+    "label": "Mean magnetic anomaly",
+    "domain": "Regional magnetic characteristics",
+    "unit": "nT",
+    "description": "Regional magnetic anomalies can reflect magnetized intrusions and their surrounding rocks."
+  },
+  "geophys_mag_std_nt": {
+    "label": "Magnetic anomaly standard deviation",
+    "domain": "Regional magnetic characteristics",
+    "unit": "nT",
+    "description": "Variation in magnetic response can indicate contrasts between intrusive bodies and host rocks."
+  },
+  "geophys_mag_abs_max_nt": {
+    "label": "Peak absolute magnetic anomaly",
+    "domain": "Regional magnetic characteristics",
+    "unit": "nT",
+    "description": "The largest anomaly magnitude highlights strong regional magnetization contrasts of either polarity."
+  },
+  "geophys_mag_grad_mean": {
+    "label": "Mean horizontal magnetic gradient",
+    "domain": "Regional magnetic characteristics",
+    "unit": "nT/km",
+    "description": "Rapid lateral changes in magnetic response can delineate structures or intrusive contacts."
+  },
+  "geophys_grav_bouguer_mean_mgal": {
+    "label": "Mean Bouguer anomaly",
+    "domain": "Gravity & crustal structure",
+    "unit": "mGal",
+    "description": "Gravity after correcting for topographic mass helps characterize regional crustal density and intrusive provinces."
+  },
+  "geophys_grav_bouguer_std_mgal": {
+    "label": "Bouguer anomaly standard deviation",
+    "domain": "Gravity & crustal structure",
+    "unit": "mGal",
+    "description": "Local variation in the Bouguer anomaly reflects density contrasts that may accompany intrusive complexes."
+  },
+  "geophys_grav_freeair_mean_mgal": {
+    "label": "Mean free-air anomaly",
+    "domain": "Gravity & crustal structure",
+    "unit": "mGal",
+    "description": "The free-air anomaly retains the effects of topography and can help characterize crustal support in mountain belts."
+  },
+  "geophys_grav_grad_mean": {
+    "label": "Mean horizontal Bouguer gradient",
+    "domain": "Gravity & crustal structure",
+    "unit": "mGal/km",
+    "description": "Sharp lateral density changes can mark faults or contacts that influence magma emplacement."
+  }
+}

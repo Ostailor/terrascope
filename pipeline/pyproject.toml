@@ -1,0 +1,23 @@
+[project]
+name = "terrascope-pipeline"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "faiss-cpu>=1.11,<2",
+    "geopandas>=1.2.1",
+    "h3>=4.2,<5",
+    "mapbox-vector-tile>=2.3.0",
+    "numpy>=2",
+    "pandas>=3.1.2",
+    "psycopg[binary]>=3.2,<4",
+    "pyarrow>=19,<26",
+    "pyogrio>=0.13.0",
+    "pyproj>=3.7.2",
+    "rasterio>=1.4.4",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.17.1",
+    "shapely>=2.1",
+    "torch>=2.7,<3",
+    "xgboost>=3.1,<4",
+]

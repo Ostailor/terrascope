@@ -1,0 +1,113 @@
+.capture-curve {
+  color: var(--muted);
+  font-size: 10.5px;
+  font-variant-numeric: tabular-nums;
+}
+.capture-heading,
+.capture-legend,
+.capture-badges {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.capture-heading {
+  justify-content: space-between;
+}
+.capture-heading h3 {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 550;
+  margin: 0;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.capture-legend {
+  margin: 5px 0;
+  column-gap: 16px;
+}
+.capture-legend span,
+.capture-heading span {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+}
+.capture-legend span::before,
+.capture-heading span::before {
+  content: "";
+  width: 13px;
+  border-top: 2px solid #ffac62;
+}
+.capture-heading span::before {
+  border-top: 1px dashed #a3afc1;
+}
+.capture-legend span + span::before {
+  border-color: #6ac6b7;
+}
+.capture-legend span {
+  color: #d5dce6;
+}
+.capture-curve svg {
+  display: block;
+  width: 100%;
+  max-height: 178px;
+  stroke-width: 1;
+  text-anchor: middle;
+  fill: #bac6d6;
+  cursor: crosshair;
+  touch-action: pan-y;
+  outline-offset: 1px;
+}
+.capture-curve svg:focus-visible {
+  outline: 1px solid var(--accent);
+}
+.capture-axis {
+  font:
+    10px var(--font-geist-mono),
+    monospace;
+  fill: var(--muted);
+}
+.capture-axis line {
+  stroke: #b7c9e41f;
+}
+.capture-curve polyline {
+  fill: none;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.capture-line {
+  filter: drop-shadow(0 0 3px #ff94384d);
+}
+.capture-tooltip {
+  text-anchor: start;
+  fill: #e7edf6;
+  font-size: 11px;
+}
+.capture-tooltip rect {
+  fill: #101925;
+  stroke: #425062;
+}
+.capture-tooltip text:first-of-type {
+  fill: #ffb270;
+  font-weight: 590;
+}
+.capture-badges {
+  margin-top: 6px;
+}
+.capture-badges span {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #ffffff04;
+  white-space: nowrap;
+}
+.capture-badges strong {
+  color: var(--ink);
+  font-weight: 520;
+  font-size: 11.5px;
+}

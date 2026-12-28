@@ -1,0 +1,56 @@
+name: terrascope
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      target: api
+    environment:
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000,http://127.0.0.1:3000}
+      DATA_STORE_BACKEND: ${DATA_STORE_BACKEND:-duckdb}
+      POSTGIS_DSN: ${POSTGIS_DSN:-host=postgis dbname=terrascope user=terrascope}
+      PGPASSWORD: ${POSTGRES_PASSWORD:-}
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-8000}:8000"
+    depends_on:
+      postgis-loader:
+        condition: service_completed_successfully
+        required: false
+    init: true
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_CESIUM_ION_TOKEN: ${NEXT_PUBLIC_CESIUM_ION_TOKEN:-}
+    environment:
+      API_ORIGIN: http://backend:8000
+    ports:
+      - "${FRONTEND_BIND:-127.0.0.1}:${FRONTEND_PORT:-3000}:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+    init: true
+
+  postgis:
+    profiles: [postgis]
+    extends:
+      file: docker-compose.postgis.yml
+      service: postgis
+
+  postgis-loader:
+    profiles: [postgis]
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      target: loader
+    environment:
+      POSTGIS_DSN: host=postgis dbname=terrascope user=terrascope
+      PGPASSWORD: ${POSTGRES_PASSWORD:-}
+    depends_on:
+      postgis:
+        condition: service_healthy
+    restart: "no"
+
+volumes:
+  postgis_data:

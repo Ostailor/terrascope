@@ -1,0 +1,664 @@
+{
+  "version": 1,
+  "mineral_id": "copper",
+  "built_at": "2026-12-27T21:40:33+00:00",
+  "width": 3600,
+  "height": 1800,
+  "bounds": [
+    -180,
+    -90,
+    180,
+    90
+  ],
+  "format": "RGBA8",
+  "crs": "EPSG:4326",
+  "resolution": 4,
+  "grid_cells": 82850,
+  "sampled_cells": 80420,
+  "inputs_sha256": {
+    "grid_h3_r4.parquet": "899e930080d45d7b01b3e8b64dfc26f1ce32776a74b85ea67046cdc133ba05bd",
+    "features_h3_r4.parquet": "acf6d5fdd0cda84219e9fbdcbb17a25f4089e244b9a8e83888ae98ffdb15133b",
+    "predictions_copper.parquet": "c0d75a1061701f39a39abafb84c895ed0faef858e76dca25336bc2080f5bf73a",
+    "features_h3_r4.json": "157c753ce6089e99f94bf841eeb9a4b43eafffb8a3cee2429ad7837a793f375c",
+    "model_xgb_copper.json": "b229bf07ef3dca00ccb33930367f80251df6d3449d31e294b915e2178eefbb33"
+  },
+  "code_sha256": {
+    "build_layers.py": "6fd7f629f784ef7ff65477a1a6ffebda5bef2c529b093be4eb1c32598416319b",
+    "metrics.py": "710c20ba365f00143b420e2521d92f98ded905d4958cf25c17f709e65cf55440",
+    "uv.lock": "5d8c9ee6ef2a62755eebc1f160a49c3664986ab72f972da8e08119d9141d2fef"
+  },
+  "land_sources": [
+    {
+      "filename": "natural_earth/ne_10m_land.zip",
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+      "citation": "Natural Earth, 1:10 million land (public domain).",
+      "downloaded_at": "2026-12-27T20:22:33+00:00",
+      "bytes": 3269070,
+      "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc"
+    },
+    {
+      "filename": "natural_earth/ne_10m_minor_islands.zip",
+      "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_minor_islands.zip",
+      "citation": "Natural Earth, 1:10 million minor islands (public domain).",
+      "downloaded_at": "2026-12-27T20:22:36+00:00",
+      "bytes": 314932,
+      "sha256": "47c0b3ce26df7b4dbabdbb251023918cb2f5c83462a426288f1f253da7284db2"
+    }
+  ],
+  "method": "North-up equirectangular. H3 R4 at each pixel center, intersected with Natural Earth land and minor islands north of 60°S. Coastline alpha uses 3×3 land support. Values outside the grid and null measurements are transparent. Some small coastal fragments have no pixel center at this scale.",
+  "prospectivity": "Phase 3 clipped-land cumulative percentiles, ties broken by ascending H3 key.",
+  "palette": "Linear interpolation of sRGB and alpha by stop value. Age uses log1p(Ma). Lithology uses the published map-unit color with class fallback. Its stops are examples only.",
+  "rock_fallback": {
+    "sedimentary": "#E6BD71",
+    "plutonic": "#FB7980",
+    "volcanic": "#B269BF",
+    "metamorphic": "#6ABC9C",
+    "unconsolidated": "#FDE7A1"
+  },
+  "layers": [
+    {
+      "id": "copper_prospectivity_weighted_pu",
+      "filename": "copper_prospectivity_weighted_pu.png",
+      "mode": "predictions",
+      "sublayer": "weighted_pu",
+      "title": "Bias-Aware PU · Primary",
+      "description": "Out-of-block relative prospectivity, ranked by clipped global land area.",
+      "legend_stops": [
+        {
+          "value": 0,
+          "color": "#301936",
+          "label": "Low"
+        },
+        {
+          "value": 35,
+          "color": "#6C193E",
+          "label": "35"
+        },
+        {
+          "value": 60,
+          "color": "#B12543",
+          "label": "Moderate"
+        },
+        {
+          "value": 75,
+          "color": "#E43A2C",
+          "label": "75"
+        },
+        {
+          "value": 85,
+          "color": "#FF691C",
+          "label": "High"
+        },
+        {
+          "value": 95,
+          "color": "#FFAC24",
+          "label": "Very High"
+        },
+        {
+          "value": 99,
+          "color": "#FFDF60",
+          "label": "99"
+        },
+        {
+          "value": 100,
+          "color": "#FFFBD2",
+          "label": "100"
+        }
+      ],
+      "alpha_stops": [
+        20,
+        48,
+        113,
+        172,
+        225,
+        252,
+        255,
+        255
+      ],
+      "unit": "percentile",
+      "model_key": "xgb_pu_bias_aware",
+      "field": "prospectivity_score",
+      "sha256": "addc5f93efc0a61107749a9219a0b267311a6f443a91201dbc5765f2449452cb",
+      "bytes": 1463322,
+      "visible_pixels": 1537988,
+      "valid_cells": 82850
+    },
+    {
+      "id": "copper_prospectivity_pu",
+      "filename": "copper_prospectivity_pu.png",
+      "mode": "predictions",
+      "sublayer": "pu",
+      "title": "Unweighted PU",
+      "description": "Out-of-block relative prospectivity, ranked by clipped global land area.",
+      "legend_stops": [
+        {
+          "value": 0,
+          "color": "#301936",
+          "label": "Low"
+        },
+        {
+          "value": 35,
+          "color": "#6C193E",
+          "label": "35"
+        },
+        {
+          "value": 60,
+          "color": "#B12543",
+          "label": "Moderate"
+        },
+        {
+          "value": 75,
+          "color": "#E43A2C",
+          "label": "75"
+        },
+        {
+          "value": 85,
+          "color": "#FF691C",
+          "label": "High"
+        },
+        {
+          "value": 95,
+          "color": "#FFAC24",
+          "label": "Very High"
+        },
+        {
+          "value": 99,
+          "color": "#FFDF60",
+          "label": "99"
+        },
+        {
+          "value": 100,
+          "color": "#FFFBD2",
+          "label": "100"
+        }
+      ],
+      "alpha_stops": [
+        20,
+        48,
+        113,
+        172,
+        225,
+        252,
+        255,
+        255
+      ],
+      "unit": "percentile",
+      "model_key": "xgb_pu_unweighted",
+      "field": "score_xgb_pu_unweighted",
+      "sha256": "555fd0be622293adb46059a458acc4c541c299896389122c452be1969e63b292",
+      "bytes": 1476423,
+      "visible_pixels": 1537988,
+      "valid_cells": 82850
+    },
+    {
+      "id": "copper_prospectivity_naive",
+      "filename": "copper_prospectivity_naive.png",
+      "mode": "predictions",
+      "sublayer": "naive",
+      "title": "Naive XGBoost",
+      "description": "Out-of-block relative prospectivity, ranked by clipped global land area.",
+      "legend_stops": [
+        {
+          "value": 0,
+          "color": "#301936",
+          "label": "Low"
+        },
+        {
+          "value": 35,
+          "color": "#6C193E",
+          "label": "35"
+        },
+        {
+          "value": 60,
+          "color": "#B12543",
+          "label": "Moderate"
+        },
+        {
+          "value": 75,
+          "color": "#E43A2C",
+          "label": "75"
+        },
+        {
+          "value": 85,
+          "color": "#FF691C",
+          "label": "High"
+        },
+        {
+          "value": 95,
+          "color": "#FFAC24",
+          "label": "Very High"
+        },
+        {
+          "value": 99,
+          "color": "#FFDF60",
+          "label": "99"
+        },
+        {
+          "value": 100,
+          "color": "#FFFBD2",
+          "label": "100"
+        }
+      ],
+      "alpha_stops": [
+        20,
+        48,
+        113,
+        172,
+        225,
+        252,
+        255,
+        255
+      ],
+      "unit": "percentile",
+      "model_key": "xgb_naive",
+      "field": "score_xgb_naive",
+      "sha256": "7de05e1337d5b011d55fdc7e37204380ce07774547d9f7b155bb183f74ec7f3f",
+      "bytes": 1481653,
+      "visible_pixels": 1537988,
+      "valid_cells": 82850
+    },
+    {
+      "id": "copper_prospectivity_logistic",
+      "filename": "copper_prospectivity_logistic.png",
+      "mode": "predictions",
+      "sublayer": "logistic",
+      "title": "Logistic Baseline",
+      "description": "Out-of-block relative prospectivity, ranked by clipped global land area.",
+      "legend_stops": [
+        {
+          "value": 0,
+          "color": "#301936",
+          "label": "Low"
+        },
+        {
+          "value": 35,
+          "color": "#6C193E",
+          "label": "35"
+        },
+        {
+          "value": 60,
+          "color": "#B12543",
+          "label": "Moderate"
+        },
+        {
+          "value": 75,
+          "color": "#E43A2C",
+          "label": "75"
+        },
+        {
+          "value": 85,
+          "color": "#FF691C",
+          "label": "High"
+        },
+        {
+          "value": 95,
+          "color": "#FFAC24",
+          "label": "Very High"
+        },
+        {
+          "value": 99,
+          "color": "#FFDF60",
+          "label": "99"
+        },
+        {
+          "value": 100,
+          "color": "#FFFBD2",
+          "label": "100"
+        }
+      ],
+      "alpha_stops": [
+        20,
+        48,
+        113,
+        172,
+        225,
+        252,
+        255,
+        255
+      ],
+      "unit": "percentile",
+      "model_key": "logistic_baseline",
+      "field": "score_logistic_baseline",
+      "sha256": "4232c5c461fdea260fe4b14f1a51abc1ac4f216dbfade1307314292a60b57091",
+      "bytes": 1458931,
+      "visible_pixels": 1537988,
+      "valid_cells": 82850
+    },
+    {
+      "id": "copper_uncertainty_combined",
+      "filename": "copper_uncertainty_combined.png",
+      "mode": "uncertainty",
+      "sublayer": "combined",
+      "title": "Combined Uncertainty",
+      "description": "60% normalized disagreement across eight PU bags and 40% data coverage gap.",
+      "legend_stops": [
+        {
+          "value": 0,
+          "color": "#314663",
+          "label": "0"
+        },
+        {
+          "value": 0.1,
+          "color": "#52578F",
+          "label": "0.1"
+        },
+        {
+          "value": 0.2,
+          "color": "#844BD1",
+          "label": "0.2"
+        },
+        {
+          "value": 0.4,
+          "color": "#DE40AE",
+          "label": "0.4"
+        },
+        {
+          "value": 0.6,
+          "color": "#FF7466",
+          "label": "0.6"
+        },
+        {
+          "value": 1,
+          "color": "#FFD66B",
+          "label": "1"
+        }
+      ],
+      "alpha_stops": [
+        88,
+        155,
+        199,
+        233,
+        250,
+        255
+      ],
+      "unit": "score",
+      "model_key": null,
+      "field": "uncertainty_score",
+      "sha256": "06f10b5357dce0ef5e97b80919212303a2e5f27990ddc8bc84b33cf2e045db54",
+      "bytes": 1435927,
+      "visible_pixels": 1537988,
+      "valid_cells": 82850
+    },
+    {
+      "id": "copper_uncertainty_epistemic",
+      "filename": "copper_uncertainty_epistemic.png",
+      "mode": "uncertainty",
+      "sublayer": "epistemic",
+      "title": "Model Disagreement (Std)",
+      "description": "Standard deviation of the eight held-out primary bag scores.",
+      "legend_stops": [
+        {
+          "value": 0,
+          "color": "#314663",
+          "label": "0"
+        },
+        {
+          "value": 0.005,
+          "color": "#52578F",
+          "label": "0.005"
+        },
+        {
+          "value": 0.015,
+          "color": "#844BD1",
+          "label": "0.015"
+        },
+        {
+          "value": 0.035,
+          "color": "#DE40AE",
+          "label": "0.035"
+        },
+        {
+          "value": 0.06,
+          "color": "#FF7466",
+          "label": "0.06"
+        },
+        {
+          "value": 0.1,
+          "color": "#FFD66B",
+          "label": "0.1"
+        }
+      ],
+      "alpha_stops": [
+        88,
+        155,
+        199,
+        233,
+        250,
+        255
+      ],
+      "unit": "σ",
+      "model_key": null,
+      "field": "uncertainty_ensemble_std",
+      "sha256": "44a35041174492d588d7bd357bef5a3d48cda5796677ca027d3dd12ec31dd6f6",
+      "bytes": 1494024,
+      "visible_pixels": 1537988,
+      "valid_cells": 82850
+    },
+    {
+      "id": "copper_uncertainty_data_gap",
+      "filename": "copper_uncertainty_data_gap.png",
+      "mode": "uncertainty",
+      "sublayer": "data_gap",
+      "title": "Data Coverage Gap",
+      "description": "Mean missing fraction for bedrock, lithology, age, magnetic and gravity data.",
+      "legend_stops": [
+        {
+          "value": 0,
+          "color": "#314663",
+          "label": "0"
+        },
+        {
+          "value": 0.05,
+          "color": "#52578F",
+          "label": "0.05"
+        },
+        {
+          "value": 0.12,
+          "color": "#844BD1",
+          "label": "0.12"
+        },
+        {
+          "value": 0.2,
+          "color": "#DE40AE",
+          "label": "0.2"
+        },
+        {
+          "value": 0.45,
+          "color": "#FF7466",
+          "label": "0.45"
+        },
+        {
+          "value": 1,
+          "color": "#FFD66B",
+          "label": "1"
+        }
+      ],
+      "alpha_stops": [
+        88,
+        155,
+        199,
+        233,
+        250,
+        255
+      ],
+      "unit": "fraction",
+      "model_key": null,
+      "field": "uncertainty_data_gap",
+      "sha256": "7336b42582881f2084e8a956426748f0937439d6aba50b24b8b41e19ebe81fff",
+      "bytes": 1201899,
+      "visible_pixels": 1537988,
+      "valid_cells": 82850
+    },
+    {
+      "id": "geology_lithology",
+      "filename": "geology_lithology.png",
+      "mode": "geology",
+      "sublayer": "lithology",
+      "title": "Lithology (Macrostrat)",
+      "description": "Dominant map-unit colors from Macrostrat. Color meanings vary by source map.",
+      "legend_stops": [
+        {
+          "value": 0,
+          "color": "#d8e700",
+          "label": "#d8e700"
+        },
+        {
+          "value": 1,
+          "color": "#F2F91D",
+          "label": "#F2F91D"
+        },
+        {
+          "value": 2,
+          "color": "#d6e165",
+          "label": "#d6e165"
+        },
+        {
+          "value": 3,
+          "color": "#fcffa4",
+          "label": "#fcffa4"
+        },
+        {
+          "value": 4,
+          "color": "#eefc66",
+          "label": "#eefc66"
+        },
+        {
+          "value": 5,
+          "color": "#e20083",
+          "label": "#e20083"
+        }
+      ],
+      "alpha_stops": [
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "unit": "map units",
+      "model_key": null,
+      "field": "geo_map_color_hex",
+      "sha256": "ea3fbeace8b50c3fa158c3bdcfeac3bec024c096b7839cc885b84b0e79f09aec",
+      "bytes": 672384,
+      "visible_pixels": 1495196,
+      "valid_cells": 81053
+    },
+    {
+      "id": "geology_age",
+      "filename": "geology_age.png",
+      "mode": "geology",
+      "sublayer": "age",
+      "title": "Geological Age (Ma)",
+      "description": "Mapped rock age on a logarithmic scale, from younger to older units.",
+      "legend_stops": [
+        {
+          "value": 0,
+          "color": "#FFF4B1",
+          "label": "0 Ma"
+        },
+        {
+          "value": 66,
+          "color": "#F6D568",
+          "label": "66 Ma"
+        },
+        {
+          "value": 100,
+          "color": "#87CF71",
+          "label": "100 Ma"
+        },
+        {
+          "value": 200,
+          "color": "#28B4A1",
+          "label": "200 Ma"
+        },
+        {
+          "value": 252,
+          "color": "#4593CD",
+          "label": "252 Ma"
+        },
+        {
+          "value": 539,
+          "color": "#916AC2",
+          "label": "539 Ma"
+        },
+        {
+          "value": 1000,
+          "color": "#D85B89",
+          "label": "1 Ga"
+        },
+        {
+          "value": 4000,
+          "color": "#991E52",
+          "label": "4 Ga"
+        }
+      ],
+      "alpha_stops": [
+        228,
+        240,
+        240,
+        244,
+        244,
+        244,
+        248,
+        250
+      ],
+      "unit": "Ma",
+      "model_key": null,
+      "field": "geo_age_log_ma",
+      "sha256": "2774317aced78bfcd10618a34cef5f7c14b45560adb4a43f5266f889c7c2fe00",
+      "bytes": 1236714,
+      "visible_pixels": 1495196,
+      "valid_cells": 81053
+    },
+    {
+      "id": "geology_igneous",
+      "filename": "geology_igneous.png",
+      "mode": "geology",
+      "sublayer": "igneous",
+      "title": "Igneous Fraction",
+      "description": "Plutonic and volcanic share of classified surface geology.",
+      "legend_stops": [
+        {
+          "value": 0,
+          "color": "#162C44",
+          "label": "0%"
+        },
+        {
+          "value": 25,
+          "color": "#205E79",
+          "label": "25%"
+        },
+        {
+          "value": 50,
+          "color": "#11A69E",
+          "label": "50%"
+        },
+        {
+          "value": 75,
+          "color": "#80DEC2",
+          "label": "75%"
+        },
+        {
+          "value": 100,
+          "color": "#FFF195",
+          "label": "100%"
+        }
+      ],
+      "alpha_stops": [
+        96,
+        177,
+        224,
+        240,
+        255
+      ],
+      "unit": "%",
+      "model_key": null,
+      "field": "geo_frac_igneous",
+      "sha256": "2a86bd2db7998796f574cd7fc4e6a1c0caee975392423dd754b68877ca80a194",
+      "bytes": 903088,
+      "visible_pixels": 1482582,
+      "valid_cells": 80315
+    }
+  ]
+}
